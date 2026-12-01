@@ -1,0 +1,663 @@
+{
+ "canvas": [
+  760,
+  270
+ ],
+ "pixels_per_unit": 32,
+ "origin": "top-left, y down. Unity (background centered at 0,0): x=(px-380)/32, y=(135-py)/32",
+ "camera": "480x270 Pixel Perfect Camera; map is ~1.6 screens wide so the camera scrolls horizontally. Start with camera left edge at x=0 (hallway).",
+ "hallway": {
+  "x_range": [
+   0,
+   131
+  ],
+  "walkable_feet_bounds": [
+   8,
+   106,
+   129,
+   204
+  ],
+  "note": "very short hallway; front door on back wall at x~14-48"
+ },
+ "room_walkable_feet_bounds": [
+  137,
+  106,
+  752,
+  262
+ ],
+ "wall_colliders_px": [
+  [
+   0,
+   0,
+   760,
+   106
+  ],
+  [
+   0,
+   205,
+   131,
+   270
+  ],
+  [
+   130,
+   205,
+   137,
+   270
+  ],
+  [
+   0,
+   263,
+   760,
+   270
+  ]
+ ],
+ "props": [
+  {
+   "name": "wall_shelves_elf",
+   "file": "wall_shelves_elf.png",
+   "frames": 1,
+   "frame_size": [
+    64,
+    76
+   ],
+   "top_left_px": [
+    144,
+    31
+   ],
+   "pivot": "bottom_center",
+   "ground_row_px": 104,
+   "collider_px": [
+    148,
+    96,
+    204,
+    104
+   ]
+  },
+  {
+   "name": "wall_shelves_globe",
+   "file": "wall_shelves_globe.png",
+   "frames": 1,
+   "frame_size": [
+    64,
+    76
+   ],
+   "top_left_px": [
+    206,
+    31
+   ],
+   "pivot": "bottom_center",
+   "ground_row_px": 104,
+   "collider_px": [
+    210,
+    96,
+    266,
+    104
+   ]
+  },
+  {
+   "name": "grandfather_clock",
+   "file": "grandfather_clock.png",
+   "frames": 1,
+   "frame_size": [
+    32,
+    68
+   ],
+   "top_left_px": [
+    354,
+    37
+   ],
+   "pivot": "bottom_center",
+   "ground_row_px": 102,
+   "collider_px": [
+    358,
+    92,
+    382,
+    102
+   ]
+  },
+  {
+   "name": "christmas_tree",
+   "file": "christmas_tree.png",
+   "frames": 2,
+   "frame_size": [
+    60,
+    96
+   ],
+   "top_left_px": [
+    410,
+    35
+   ],
+   "pivot": "bottom_center",
+   "ground_row_px": 128,
+   "collider_px": [
+    417,
+    112,
+    463,
+    128
+   ]
+  },
+  {
+   "name": "fireplace",
+   "file": "fireplace.png",
+   "frames": 4,
+   "frame_size": [
+    108,
+    96
+   ],
+   "top_left_px": [
+    494,
+    11
+   ],
+   "pivot": "bottom_center",
+   "ground_row_px": 104,
+   "collider_px": [
+    500,
+    90,
+    596,
+    104
+   ]
+  },
+  {
+   "name": "nutcracker",
+   "file": "nutcracker.png",
+   "frames": 1,
+   "frame_size": [
+    20,
+    42
+   ],
+   "top_left_px": [
+    474,
+    69
+   ],
+   "pivot": "bottom_center",
+   "ground_row_px": 108,
+   "collider_px": [
+    477,
+    103,
+    491,
+    108
+   ]
+  },
+  {
+   "name": "poinsettia",
+   "file": "poinsettia.png",
+   "frames": 1,
+   "frame_size": [
+    26,
+    34
+   ],
+   "top_left_px": [
+    283,
+    85
+   ],
+   "pivot": "bottom_center",
+   "ground_row_px": 116,
+   "collider_px": [
+    287,
+    110,
+    305,
+    116
+   ]
+  },
+  {
+   "name": "table",
+   "file": "table.png",
+   "frames": 1,
+   "frame_size": [
+    84,
+    52
+   ],
+   "top_left_px": [
+    614,
+    91
+   ],
+   "pivot": "bottom_center",
+   "ground_row_px": 140,
+   "collider_px": [
+    620,
+    114,
+    692,
+    140
+   ]
+  },
+  {
+   "name": "bookshelf",
+   "file": "bookshelf.png",
+   "frames": 1,
+   "frame_size": [
+    56,
+    74
+   ],
+   "top_left_px": [
+    698,
+    33
+   ],
+   "pivot": "bottom_center",
+   "ground_row_px": 104,
+   "collider_px": [
+    700,
+    94,
+    752,
+    104
+   ]
+  },
+  {
+   "name": "coat_rack",
+   "file": "coat_rack.png",
+   "frames": 1,
+   "frame_size": [
+    32,
+    64
+   ],
+   "top_left_px": [
+    48,
+    57
+   ],
+   "pivot": "bottom_center",
+   "ground_row_px": 118,
+   "collider_px": [
+    53,
+    110,
+    75,
+    118
+   ]
+  },
+  {
+   "name": "hall_bench",
+   "file": "hall_bench.png",
+   "frames": 1,
+   "frame_size": [
+    50,
+    30
+   ],
+   "top_left_px": [
+    81,
+    99
+   ],
+   "pivot": "bottom_center",
+   "ground_row_px": 126,
+   "collider_px": [
+    84,
+    116,
+    128,
+    126
+   ]
+  },
+  {
+   "name": "lamp_side_table",
+   "file": "lamp_side_table.png",
+   "frames": 1,
+   "frame_size": [
+    32,
+    50
+   ],
+   "top_left_px": [
+    144,
+    185
+   ],
+   "pivot": "bottom_center",
+   "ground_row_px": 232,
+   "collider_px": [
+    148,
+    218,
+    172,
+    232
+   ]
+  },
+  {
+   "name": "sofa",
+   "file": "sofa.png",
+   "frames": 1,
+   "frame_size": [
+    92,
+    48
+   ],
+   "top_left_px": [
+    184,
+    193
+   ],
+   "pivot": "bottom_center",
+   "ground_row_px": 238,
+   "collider_px": [
+    186,
+    214,
+    274,
+    238
+   ]
+  },
+  {
+   "name": "rocking_horse",
+   "file": "rocking_horse.png",
+   "frames": 1,
+   "frame_size": [
+    46,
+    44
+   ],
+   "top_left_px": [
+    181,
+    135
+   ],
+   "pivot": "bottom_center",
+   "ground_row_px": 176,
+   "collider_px": [
+    184,
+    166,
+    224,
+    176
+   ]
+  },
+  {
+   "name": "coffee_table",
+   "file": "coffee_table.png",
+   "frames": 1,
+   "frame_size": [
+    60,
+    36
+   ],
+   "top_left_px": [
+    310,
+    179
+   ],
+   "pivot": "bottom_center",
+   "ground_row_px": 212,
+   "collider_px": [
+    314,
+    200,
+    366,
+    212
+   ]
+  },
+  {
+   "name": "ottoman",
+   "file": "ottoman.png",
+   "frames": 1,
+   "frame_size": [
+    36,
+    26
+   ],
+   "top_left_px": [
+    402,
+    217
+   ],
+   "pivot": "bottom_center",
+   "ground_row_px": 240,
+   "collider_px": [
+    405,
+    232,
+    435,
+    240
+   ]
+  },
+  {
+   "name": "armchair",
+   "file": "armchair.png",
+   "frames": 1,
+   "frame_size": [
+    44,
+    44
+   ],
+   "top_left_px": [
+    678,
+    205
+   ],
+   "pivot": "bottom_center",
+   "ground_row_px": 246,
+   "collider_px": [
+    682,
+    224,
+    718,
+    246
+   ]
+  }
+ ],
+ "present_spots": [
+  {
+   "name": "shelf_elf_1",
+   "x": 162,
+   "y": 58,
+   "type": "shelf",
+   "note": "present bottom-center sits here"
+  },
+  {
+   "name": "shelf_elf_2",
+   "x": 172,
+   "y": 80,
+   "type": "shelf",
+   "note": "present bottom-center sits here"
+  },
+  {
+   "name": "shelf_elf_3",
+   "x": 190,
+   "y": 80,
+   "type": "shelf",
+   "note": "present bottom-center sits here"
+  },
+  {
+   "name": "shelf_elf_4",
+   "x": 160,
+   "y": 101,
+   "type": "shelf",
+   "note": "present bottom-center sits here"
+  },
+  {
+   "name": "shelf_elf_5",
+   "x": 176,
+   "y": 101,
+   "type": "shelf",
+   "note": "present bottom-center sits here"
+  },
+  {
+   "name": "shelf_globe_1",
+   "x": 224,
+   "y": 58,
+   "type": "shelf",
+   "note": "present bottom-center sits here"
+  },
+  {
+   "name": "shelf_globe_2",
+   "x": 234,
+   "y": 80,
+   "type": "shelf",
+   "note": "present bottom-center sits here"
+  },
+  {
+   "name": "shelf_globe_3",
+   "x": 252,
+   "y": 80,
+   "type": "shelf",
+   "note": "present bottom-center sits here"
+  },
+  {
+   "name": "shelf_globe_4",
+   "x": 222,
+   "y": 101,
+   "type": "shelf",
+   "note": "present bottom-center sits here"
+  },
+  {
+   "name": "shelf_globe_5",
+   "x": 238,
+   "y": 101,
+   "type": "shelf",
+   "note": "present bottom-center sits here"
+  },
+  {
+   "name": "stocking_1",
+   "x": 515,
+   "y": 57,
+   "type": "stocking",
+   "note": "present bottom-center sits here"
+  },
+  {
+   "name": "stocking_2",
+   "x": 537,
+   "y": 57,
+   "type": "stocking",
+   "note": "present bottom-center sits here"
+  },
+  {
+   "name": "stocking_3",
+   "x": 560,
+   "y": 57,
+   "type": "stocking",
+   "note": "present bottom-center sits here"
+  },
+  {
+   "name": "stocking_4",
+   "x": 582,
+   "y": 57,
+   "type": "stocking",
+   "note": "present bottom-center sits here"
+  },
+  {
+   "name": "tree_left",
+   "x": 418,
+   "y": 133,
+   "type": "surface",
+   "note": "present bottom-center sits here"
+  },
+  {
+   "name": "tree_center",
+   "x": 440,
+   "y": 137,
+   "type": "surface",
+   "note": "present bottom-center sits here"
+  },
+  {
+   "name": "tree_right",
+   "x": 462,
+   "y": 133,
+   "type": "surface",
+   "note": "present bottom-center sits here"
+  },
+  {
+   "name": "table_left",
+   "x": 634,
+   "y": 113,
+   "type": "surface",
+   "note": "present bottom-center sits here"
+  },
+  {
+   "name": "table_right",
+   "x": 678,
+   "y": 113,
+   "type": "surface",
+   "note": "present bottom-center sits here"
+  },
+  {
+   "name": "coffee_table_left",
+   "x": 322,
+   "y": 196,
+   "type": "surface",
+   "note": "present bottom-center sits here"
+  },
+  {
+   "name": "coffee_table_right",
+   "x": 362,
+   "y": 196,
+   "type": "surface",
+   "note": "present bottom-center sits here"
+  },
+  {
+   "name": "sofa_left",
+   "x": 210,
+   "y": 224,
+   "type": "surface",
+   "note": "present bottom-center sits here"
+  },
+  {
+   "name": "sofa_right",
+   "x": 250,
+   "y": 224,
+   "type": "surface",
+   "note": "present bottom-center sits here"
+  },
+  {
+   "name": "armchair_seat",
+   "x": 700,
+   "y": 238,
+   "type": "surface",
+   "note": "present bottom-center sits here"
+  },
+  {
+   "name": "clock_base",
+   "x": 370,
+   "y": 109,
+   "type": "surface",
+   "note": "present bottom-center sits here"
+  },
+  {
+   "name": "bookshelf_front",
+   "x": 726,
+   "y": 112,
+   "type": "surface",
+   "note": "present bottom-center sits here"
+  },
+  {
+   "name": "lamp_table_top",
+   "x": 160,
+   "y": 216,
+   "type": "surface",
+   "note": "present bottom-center sits here"
+  },
+  {
+   "name": "rocking_horse_front",
+   "x": 230,
+   "y": 184,
+   "type": "surface",
+   "note": "present bottom-center sits here"
+  },
+  {
+   "name": "ottoman_top",
+   "x": 420,
+   "y": 234,
+   "type": "surface",
+   "note": "present bottom-center sits here"
+  },
+  {
+   "name": "rug_center",
+   "x": 470,
+   "y": 202,
+   "type": "surface",
+   "note": "present bottom-center sits here"
+  },
+  {
+   "name": "rug_front",
+   "x": 380,
+   "y": 236,
+   "type": "surface",
+   "note": "present bottom-center sits here"
+  },
+  {
+   "name": "hall_bench",
+   "x": 100,
+   "y": 113,
+   "type": "surface",
+   "note": "present bottom-center sits here"
+  },
+  {
+   "name": "hall_runner",
+   "x": 70,
+   "y": 176,
+   "type": "surface",
+   "note": "present bottom-center sits here"
+  }
+ ],
+ "minion_entrances": [
+  {
+   "name": "front_door",
+   "x": 31,
+   "y": 112
+  },
+  {
+   "name": "window_A",
+   "x": 310,
+   "y": 80
+  },
+  {
+   "name": "window_B",
+   "x": 648,
+   "y": 80
+  }
+ ]
+}
