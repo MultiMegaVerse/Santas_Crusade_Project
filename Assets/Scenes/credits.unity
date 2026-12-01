@@ -9915,7 +9915,7 @@ Transform:
   m_GameObject: {fileID: 477357883}
   serializedVersion: 2
   m_LocalRotation: {x: 0.008330543, y: 0.7070577, z: -0.7070578, w: -0.008330392}
-  m_LocalPosition: {x: 6.81, y: 8.91, z: -0}
+  m_LocalPosition: {x: 7.9, y: 11.01, z: 0}
   m_LocalScale: {x: 0.20704772, y: 0.20704785, z: 1.5214498}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -14772,7 +14772,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
   m_ReferenceResolution: {x: 800, y: 600}
@@ -19691,7 +19691,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 1, y: -27, z: -3063.0002}
-  m_LocalScale: {x: 35.825882, y: 26.108318, z: 30.022509}
+  m_LocalScale: {x: 38.781517, y: 28.262255, z: 32.499367}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 974446174}
