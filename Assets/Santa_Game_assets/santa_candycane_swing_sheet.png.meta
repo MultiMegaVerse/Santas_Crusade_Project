@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: c974621600f9e36499338bfa08155276
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5015939191159158385
+    second: santa_candycane_swing_sheet_0
+  - first:
+      213: 5475001420409395028
+    second: santa_candycane_swing_sheet_1
+  - first:
+      213: 256474440945400457
+    second: santa_candycane_swing_sheet_2
+  - first:
+      213: 4501492808842395261
+    second: santa_candycane_swing_sheet_3
+  - first:
+      213: -2449505777889967453
+    second: santa_candycane_swing_sheet_4
+  - first:
+      213: 421807288982864172
+    second: santa_candycane_swing_sheet_5
+  - first:
+      213: 8334043303458728889
+    second: santa_candycane_swing_sheet_6
+  - first:
+      213: 4723449257839177551
+    second: santa_candycane_swing_sheet_7
+  - first:
+      213: 6821077465983019895
+    second: santa_candycane_swing_sheet_8
+  - first:
+      213: -496260015147528342
+    second: santa_candycane_swing_sheet_9
+  - first:
+      213: -2999009651170008227
+    second: santa_candycane_swing_sheet_10
+  - first:
+      213: 1270448709364123397
+    second: santa_candycane_swing_sheet_11
+  - first:
+      213: -515972952142570241
+    second: santa_candycane_swing_sheet_12
+  - first:
+      213: 5871983085192387311
+    second: santa_candycane_swing_sheet_13
+  - first:
+      213: -3179697188268670168
+    second: santa_candycane_swing_sheet_14
+  - first:
+      213: -5192160584263489972
+    second: santa_candycane_swing_sheet_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: santa_candycane_swing_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 98
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f898ff791edc36ab0800000000000000
+      internalID: -5015939191159158385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa_candycane_swing_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 98
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 457d248b8cc1bfb40800000000000000
+      internalID: 5475001420409395028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa_candycane_swing_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 98
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98a748a252e2f8300800000000000000
+      internalID: 256474440945400457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa_candycane_swing_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 98
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7eb6061cd3887e30800000000000000
+      internalID: 4501492808842395261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa_candycane_swing_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 66
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a20a99197b910ed0800000000000000
+      internalID: -2449505777889967453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa_candycane_swing_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 66
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c218e779e7f8ad500800000000000000
+      internalID: 421807288982864172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa_candycane_swing_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 66
+        width: 29
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bb61659a3878a370800000000000000
+      internalID: 8334043303458728889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa_candycane_swing_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 66
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4f2618f2101d8140800000000000000
+      internalID: 4723449257839177551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa_candycane_swing_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 34
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77be651d0d559ae50800000000000000
+      internalID: 6821077465983019895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa_candycane_swing_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 34
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6fc6e0452eec19f0800000000000000
+      internalID: -496260015147528342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa_candycane_swing_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 34
+        width: 29
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d532b089c906166d0800000000000000
+      internalID: -2999009651170008227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa_candycane_swing_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 34
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 507800bbe5a81a110800000000000000
+      internalID: 1270448709364123397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa_candycane_swing_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 2
+        width: 22
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffc15d17555e6d8f0800000000000000
+      internalID: -515972952142570241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa_candycane_swing_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 2
+        width: 26
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fea9eff31897d7150800000000000000
+      internalID: 5871983085192387311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa_candycane_swing_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 2
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82300f701427fd3d0800000000000000
+      internalID: -3179697188268670168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa_candycane_swing_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 2
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c46a036357db1f7b0800000000000000
+      internalID: -5192160584263489972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      santa_candycane_swing_sheet_0: -5015939191159158385
+      santa_candycane_swing_sheet_1: 5475001420409395028
+      santa_candycane_swing_sheet_10: -2999009651170008227
+      santa_candycane_swing_sheet_11: 1270448709364123397
+      santa_candycane_swing_sheet_12: -515972952142570241
+      santa_candycane_swing_sheet_13: 5871983085192387311
+      santa_candycane_swing_sheet_14: -3179697188268670168
+      santa_candycane_swing_sheet_15: -5192160584263489972
+      santa_candycane_swing_sheet_2: 256474440945400457
+      santa_candycane_swing_sheet_3: 4501492808842395261
+      santa_candycane_swing_sheet_4: -2449505777889967453
+      santa_candycane_swing_sheet_5: 421807288982864172
+      santa_candycane_swing_sheet_6: 8334043303458728889
+      santa_candycane_swing_sheet_7: 4723449257839177551
+      santa_candycane_swing_sheet_8: 6821077465983019895
+      santa_candycane_swing_sheet_9: -496260015147528342
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
