@@ -1,55 +1,55 @@
 fileFormatVersion: 2
-guid: c974621600f9e36499338bfa08155276
+guid: c72541b5f4a68364a9dda9b6d0a9a858
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -5015939191159158385
-    second: santa_candycane_swing_sheet_0
+      213: 8832204069360640163
+    second: grinchling_walk_sheet_0
   - first:
-      213: 5475001420409395028
-    second: santa_candycane_swing_sheet_1
+      213: 3628086409900888041
+    second: grinchling_walk_sheet_1
   - first:
-      213: 256474440945400457
-    second: santa_candycane_swing_sheet_2
+      213: 6184958258420069947
+    second: grinchling_walk_sheet_2
   - first:
-      213: 4501492808842395261
-    second: santa_candycane_swing_sheet_3
+      213: -1959729811059410177
+    second: grinchling_walk_sheet_3
   - first:
-      213: -2449505777889967453
-    second: santa_candycane_swing_sheet_4
+      213: 4166450228320210311
+    second: grinchling_walk_sheet_4
   - first:
-      213: 421807288982864172
-    second: santa_candycane_swing_sheet_5
+      213: -3132763307231304219
+    second: grinchling_walk_sheet_5
   - first:
-      213: 8334043303458728889
-    second: santa_candycane_swing_sheet_6
+      213: -6065569722752640683
+    second: grinchling_walk_sheet_6
   - first:
-      213: 4723449257839177551
-    second: santa_candycane_swing_sheet_7
+      213: -8591411532202544731
+    second: grinchling_walk_sheet_7
   - first:
-      213: 6821077465983019895
-    second: santa_candycane_swing_sheet_8
+      213: 5884134978641366292
+    second: grinchling_walk_sheet_8
   - first:
-      213: -496260015147528342
-    second: santa_candycane_swing_sheet_9
+      213: -2191533035558123850
+    second: grinchling_walk_sheet_9
   - first:
-      213: -2999009651170008227
-    second: santa_candycane_swing_sheet_10
+      213: 6767465877618155832
+    second: grinchling_walk_sheet_10
   - first:
-      213: 1270448709364123397
-    second: santa_candycane_swing_sheet_11
+      213: -6457042270432905640
+    second: grinchling_walk_sheet_11
   - first:
-      213: -515972952142570241
-    second: santa_candycane_swing_sheet_12
+      213: -4528401762930698233
+    second: grinchling_walk_sheet_12
   - first:
-      213: 5871983085192387311
-    second: santa_candycane_swing_sheet_13
+      213: 8719981375764513223
+    second: grinchling_walk_sheet_13
   - first:
-      213: -3179697188268670168
-    second: santa_candycane_swing_sheet_14
+      213: -4931242530022840816
+    second: grinchling_walk_sheet_14
   - first:
-      213: -5192160584263489972
-    second: santa_candycane_swing_sheet_15
+      213: 6232547245610097448
+    second: grinchling_walk_sheet_15
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -145,353 +145,353 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: santa_candycane_swing_sheet_0
+      name: grinchling_walk_sheet_0
       rect:
         serializedVersion: 2
-        x: 4
-        y: 98
-        width: 24
-        height: 29
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 96
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f898ff791edc36ab0800000000000000
-      internalID: -5015939191159158385
+      spriteID: 3a0200a5eca429a70800000000000000
+      internalID: 8832204069360640163
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: santa_candycane_swing_sheet_1
+      name: grinchling_walk_sheet_1
       rect:
         serializedVersion: 2
-        x: 31
-        y: 98
-        width: 29
-        height: 28
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 32
+        y: 96
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 457d248b8cc1bfb40800000000000000
-      internalID: 5475001420409395028
+      spriteID: 9ef809c0e5d895230800000000000000
+      internalID: 3628086409900888041
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: santa_candycane_swing_sheet_2
+      name: grinchling_walk_sheet_2
       rect:
         serializedVersion: 2
-        x: 63
-        y: 98
-        width: 29
-        height: 28
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 64
+        y: 96
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 98a748a252e2f8300800000000000000
-      internalID: 256474440945400457
+      spriteID: b363fb744c265d550800000000000000
+      internalID: 6184958258420069947
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: santa_candycane_swing_sheet_3
+      name: grinchling_walk_sheet_3
       rect:
         serializedVersion: 2
-        x: 101
-        y: 98
-        width: 23
-        height: 28
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 96
+        y: 96
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d7eb6061cd3887e30800000000000000
-      internalID: 4501492808842395261
+      spriteID: ffa7f04be14adc4e0800000000000000
+      internalID: -1959729811059410177
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: santa_candycane_swing_sheet_4
+      name: grinchling_walk_sheet_4
       rect:
         serializedVersion: 2
-        x: 9
-        y: 66
-        width: 21
-        height: 27
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 64
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3a20a99197b910ed0800000000000000
-      internalID: -2449505777889967453
+      spriteID: 78d0f59686432d930800000000000000
+      internalID: 4166450228320210311
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: santa_candycane_swing_sheet_5
+      name: grinchling_walk_sheet_5
       rect:
         serializedVersion: 2
-        x: 37
-        y: 66
-        width: 23
-        height: 29
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 32
+        y: 64
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: c218e779e7f8ad500800000000000000
-      internalID: 421807288982864172
+      spriteID: 5e5a913ce503684d0800000000000000
+      internalID: -3132763307231304219
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: santa_candycane_swing_sheet_6
+      name: grinchling_walk_sheet_6
       rect:
         serializedVersion: 2
-        x: 63
-        y: 66
-        width: 29
-        height: 26
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 64
+        y: 64
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9bb61659a3878a370800000000000000
-      internalID: 8334043303458728889
+      spriteID: 559d6f25974c2dba0800000000000000
+      internalID: -6065569722752640683
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: santa_candycane_swing_sheet_7
+      name: grinchling_walk_sheet_7
       rect:
         serializedVersion: 2
-        x: 105
-        y: 66
-        width: 19
-        height: 26
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 96
+        y: 64
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f4f2618f2101d8140800000000000000
-      internalID: 4723449257839177551
+      spriteID: 5a17fdf0bbc25c880800000000000000
+      internalID: -8591411532202544731
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: santa_candycane_swing_sheet_8
+      name: grinchling_walk_sheet_8
       rect:
         serializedVersion: 2
-        x: 2
-        y: 34
-        width: 21
-        height: 27
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 32
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 77be651d0d559ae50800000000000000
-      internalID: 6821077465983019895
+      spriteID: 41d8e5c6695a8a150800000000000000
+      internalID: 5884134978641366292
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: santa_candycane_swing_sheet_9
+      name: grinchling_walk_sheet_9
       rect:
         serializedVersion: 2
-        x: 36
-        y: 34
-        width: 23
-        height: 29
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 32
+        y: 32
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a6fc6e0452eec19f0800000000000000
-      internalID: -496260015147528342
+      spriteID: 6b6460eb05c1691e0800000000000000
+      internalID: -2191533035558123850
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: santa_candycane_swing_sheet_10
+      name: grinchling_walk_sheet_10
       rect:
         serializedVersion: 2
-        x: 68
-        y: 34
-        width: 29
-        height: 26
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 64
+        y: 32
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d532b089c906166d0800000000000000
-      internalID: -2999009651170008227
+      spriteID: 831e1013c5edaed50800000000000000
+      internalID: 6767465877618155832
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: santa_candycane_swing_sheet_11
+      name: grinchling_walk_sheet_11
       rect:
         serializedVersion: 2
-        x: 100
-        y: 34
-        width: 19
-        height: 26
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 96
+        y: 32
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 507800bbe5a81a110800000000000000
-      internalID: 1270448709364123397
+      spriteID: 8563a23144af366a0800000000000000
+      internalID: -6457042270432905640
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: santa_candycane_swing_sheet_12
+      name: grinchling_walk_sheet_12
       rect:
         serializedVersion: 2
-        x: 7
-        y: 2
-        width: 22
-        height: 29
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 0
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ffc15d17555e6d8f0800000000000000
-      internalID: -515972952142570241
+      spriteID: 7085340d692e721c0800000000000000
+      internalID: -4528401762930698233
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: santa_candycane_swing_sheet_13
+      name: grinchling_walk_sheet_13
       rect:
         serializedVersion: 2
-        x: 39
-        y: 2
-        width: 26
-        height: 29
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 32
+        y: 0
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: fea9eff31897d7150800000000000000
-      internalID: 5871983085192387311
+      spriteID: 7c1477e5cd8930970800000000000000
+      internalID: 8719981375764513223
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: santa_candycane_swing_sheet_14
+      name: grinchling_walk_sheet_14
       rect:
         serializedVersion: 2
-        x: 71
-        y: 2
-        width: 26
-        height: 28
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 64
+        y: 0
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 82300f701427fd3d0800000000000000
-      internalID: -3179697188268670168
+      spriteID: 016a0b8bb05b09bb0800000000000000
+      internalID: -4931242530022840816
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: santa_candycane_swing_sheet_15
+      name: grinchling_walk_sheet_15
       rect:
         serializedVersion: 2
-        x: 103
-        y: 2
-        width: 20
-        height: 28
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 96
+        y: 0
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: c46a036357db1f7b0800000000000000
-      internalID: -5192160584263489972
+      spriteID: 82bdd6cc2b47e7650800000000000000
+      internalID: 6232547245610097448
       vertices: []
       indices: 
       edges: []
@@ -500,7 +500,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 10a2cd3fe7cc4524b8dcef552426c213
     internalID: 0
     vertices: []
     indices: 
@@ -508,24 +508,26 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      santa_candycane_swing_sheet_0: -5015939191159158385
-      santa_candycane_swing_sheet_1: 5475001420409395028
-      santa_candycane_swing_sheet_10: -2999009651170008227
-      santa_candycane_swing_sheet_11: 1270448709364123397
-      santa_candycane_swing_sheet_12: -515972952142570241
-      santa_candycane_swing_sheet_13: 5871983085192387311
-      santa_candycane_swing_sheet_14: -3179697188268670168
-      santa_candycane_swing_sheet_15: -5192160584263489972
-      santa_candycane_swing_sheet_2: 256474440945400457
-      santa_candycane_swing_sheet_3: 4501492808842395261
-      santa_candycane_swing_sheet_4: -2449505777889967453
-      santa_candycane_swing_sheet_5: 421807288982864172
-      santa_candycane_swing_sheet_6: 8334043303458728889
-      santa_candycane_swing_sheet_7: 4723449257839177551
-      santa_candycane_swing_sheet_8: 6821077465983019895
-      santa_candycane_swing_sheet_9: -496260015147528342
+      grinchling_walk_sheet_0: 8832204069360640163
+      grinchling_walk_sheet_1: 3628086409900888041
+      grinchling_walk_sheet_10: 6767465877618155832
+      grinchling_walk_sheet_11: -6457042270432905640
+      grinchling_walk_sheet_12: -4528401762930698233
+      grinchling_walk_sheet_13: 8719981375764513223
+      grinchling_walk_sheet_14: -4931242530022840816
+      grinchling_walk_sheet_15: 6232547245610097448
+      grinchling_walk_sheet_2: 6184958258420069947
+      grinchling_walk_sheet_3: -1959729811059410177
+      grinchling_walk_sheet_4: 4166450228320210311
+      grinchling_walk_sheet_5: -3132763307231304219
+      grinchling_walk_sheet_6: -6065569722752640683
+      grinchling_walk_sheet_7: -8591411532202544731
+      grinchling_walk_sheet_8: 5884134978641366292
+      grinchling_walk_sheet_9: -2191533035558123850
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

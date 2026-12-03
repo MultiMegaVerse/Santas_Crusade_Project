@@ -1,31 +1,22 @@
 fileFormatVersion: 2
-guid: 5f29871087200884b9d5e8e31a9099b9
+guid: cb17e06041db1584d8681e59bc99cada
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 2145681461257487117
-    second: grinchling_death_sheet_0
+      213: -1248929444868028375
+    second: grinchling_steal_sheet_0
   - first:
-      213: -1770236010351666181
-    second: grinchling_death_sheet_1
+      213: -6200883439500159165
+    second: grinchling_steal_sheet_1
   - first:
-      213: 7366854330444821973
-    second: grinchling_death_sheet_2
+      213: -2529071149027549023
+    second: grinchling_steal_sheet_2
   - first:
-      213: -6594279683312707570
-    second: grinchling_death_sheet_3
+      213: 6581130592751493241
+    second: grinchling_steal_sheet_3
   - first:
-      213: 5096476870681166073
-    second: grinchling_death_sheet_4
-  - first:
-      213: 2697471364941243828
-    second: grinchling_death_sheet_5
-  - first:
-      213: 7187438506797726864
-    second: grinchling_death_sheet_6
-  - first:
-      213: -2366277496381558597
-    second: grinchling_death_sheet_7
+      213: -2431146741640711626
+    second: grinchling_steal_sheet_4
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -121,177 +112,111 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: grinchling_death_sheet_0
+      name: grinchling_steal_sheet_0
       rect:
         serializedVersion: 2
-        x: 8
-        y: 2
-        width: 18
-        height: 25
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d03c463bbedf6cd10800000000000000
-      internalID: 2145681461257487117
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: grinchling_death_sheet_1
-      rect:
-        serializedVersion: 2
-        x: 44
-        y: 20
-        width: 17
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: bfb526a4abbde67e0800000000000000
-      internalID: -1770236010351666181
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: grinchling_death_sheet_2
-      rect:
-        serializedVersion: 2
-        x: 78
-        y: 24
-        width: 17
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5d536367bf25c3660800000000000000
-      internalID: 7366854330444821973
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: grinchling_death_sheet_3
-      rect:
-        serializedVersion: 2
-        x: 39
-        y: 2
-        width: 16
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e081296e0996c74a0800000000000000
-      internalID: -6594279683312707570
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: grinchling_death_sheet_4
-      rect:
-        serializedVersion: 2
-        x: 70
-        y: 2
-        width: 16
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9f002fa26b25ab640800000000000000
-      internalID: 5096476870681166073
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: grinchling_death_sheet_5
-      rect:
-        serializedVersion: 2
-        x: 99
-        y: 7
-        width: 29
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4b56c132ae75f6520800000000000000
-      internalID: 2697471364941243828
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: grinchling_death_sheet_6
-      rect:
-        serializedVersion: 2
-        x: 131
-        y: 1
-        width: 30
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 09c74a2cd39eeb360800000000000000
-      internalID: 7187438506797726864
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: grinchling_death_sheet_7
-      rect:
-        serializedVersion: 2
-        x: 160
+        x: 0
         y: 0
         width: 32
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: bb03d24772b492fd0800000000000000
-      internalID: -2366277496381558597
+      spriteID: 9288d197949eaaee0800000000000000
+      internalID: -1248929444868028375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grinchling_steal_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3479dfe8d5902f9a0800000000000000
+      internalID: -6200883439500159165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grinchling_steal_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a02686803fe6ecd0800000000000000
+      internalID: -2529071149027549023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grinchling_steal_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 970a861e76fd45b50800000000000000
+      internalID: 6581130592751493241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grinchling_steal_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63238a35be4d24ed0800000000000000
+      internalID: -2431146741640711626
       vertices: []
       indices: 
       edges: []
@@ -300,7 +225,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: a85bd2b423cd0224e83fd43de9d308e3
     internalID: 0
     vertices: []
     indices: 
@@ -308,16 +233,15 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      grinchling_death_sheet_0: 2145681461257487117
-      grinchling_death_sheet_1: -1770236010351666181
-      grinchling_death_sheet_2: 7366854330444821973
-      grinchling_death_sheet_3: -6594279683312707570
-      grinchling_death_sheet_4: 5096476870681166073
-      grinchling_death_sheet_5: 2697471364941243828
-      grinchling_death_sheet_6: 7187438506797726864
-      grinchling_death_sheet_7: -2366277496381558597
+      grinchling_steal_sheet_0: -1248929444868028375
+      grinchling_steal_sheet_1: -6200883439500159165
+      grinchling_steal_sheet_2: -2529071149027549023
+      grinchling_steal_sheet_3: 6581130592751493241
+      grinchling_steal_sheet_4: -2431146741640711626
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
