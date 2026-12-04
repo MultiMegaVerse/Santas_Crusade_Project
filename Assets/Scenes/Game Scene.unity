@@ -119,6 +119,24 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &367763709 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8948864374680363068, guid: d4f9a27d2d3a28441a453d6be872721a, type: 3}
+  m_PrefabInstance: {fileID: 7817894107370590038}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &367763710
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 367763709}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5ffcc6b6e48b532459894aa1c7ac8f79, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Movement
+  speed: 0.005
 --- !u!1 &387587355
 GameObject:
   m_ObjectHideFlags: 0
@@ -253,10 +271,10 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0
+    x: 0.019909503
     y: 0
-    width: 1
-    height: 0.99964744
+    width: 0.9604827
+    height: 1
   near clip plane: 0.3
   far clip plane: 1000
   field of view: 60
@@ -586,11 +604,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 5401411977282815652, guid: d4f9a27d2d3a28441a453d6be872721a, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -5.97
+      value: -5
       objectReference: {fileID: 0}
     - target: {fileID: 5401411977282815652, guid: d4f9a27d2d3a28441a453d6be872721a, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.46
+      value: -1
       objectReference: {fileID: 0}
     - target: {fileID: 5401411977282815652, guid: d4f9a27d2d3a28441a453d6be872721a, type: 3}
       propertyPath: m_LocalPosition.z
@@ -631,7 +649,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8948864374680363068, guid: d4f9a27d2d3a28441a453d6be872721a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 367763710}
   m_SourcePrefab: {fileID: 100100000, guid: d4f9a27d2d3a28441a453d6be872721a, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
