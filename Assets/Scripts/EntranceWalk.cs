@@ -2,138 +2,55 @@ using UnityEngine;
 
 public class EntranceWalk : MonoBehaviour
 {
-    [Header("Entrance Walk Settings")]
-    [SerializeField] private Vector2 walkDirection = new Vector2(0f, -1f);
-    [SerializeField] private float walkSpeed = 2f;
-    [SerializeField] private float walkDistance = 1.5f;
+    [Header("Entrance Settings")]
+    [SerializeField] private Vector3 startOffset = new Vector3(0f, 2.5f, 0f);
+    [SerializeField] private float walkDuration = 1.5f;
 
     [Header("Handoff References")]
-    [SerializeField] private Behaviour movementScript;
-    [SerializeField] private CameraFollowX cameraFollowScript;
+    [SerializeField] private MonoBehaviour movementScript;
+    [SerializeField] private Behaviour attackScript;
+    [SerializeField] private Behaviour cameraFollowScript;
 
-    [Header("Animator Parameters")]
-    [SerializeField] private string isMovingParam = "IsMoving";
-    [SerializeField] private string moveXParam = "MoveX";
-    [SerializeField] private string moveYParam = "MoveY";
-
-    private Rigidbody2D rb;
-    private Animator anim;
-
-    private Vector2 startPos;
-    private Vector2 finalPos;
-    private bool isEntering = true;
+    private Vector3 startPos;
+    private Vector3 targetPos;
+    private float elapsed;
+    private bool isWalking = true;
 
     private void Awake()
     {
-        rb = GetComponent<Rigidbody2D>();
-        anim = GetComponent<Animator>();
+        // Santa is placed at his starting spot in the scene; walk toward startPos + startOffset
+        startPos = transform.position;
+        targetPos = startPos + startOffset;
 
-        if (movementScript != null)
-        {
-            movementScript.enabled = false;
-        }
-
-        if (cameraFollowScript != null)
-        {
-            cameraFollowScript.enabled = false;
-        }
+        if (movementScript != null) movementScript.enabled = false;
+        if (attackScript != null) attackScript.enabled = false;
+        if (cameraFollowScript != null) cameraFollowScript.enabled = false;
     }
 
-    private void Start()
+    private void Update()
     {
-        Vector2 dir = walkDirection.sqrMagnitude > 0.0001f ? walkDirection.normalized : Vector2.down;
-        walkDirection = dir;
+        if (!isWalking) return;
 
-        startPos = rb != null ? rb.position : (Vector2)transform.position;
-        finalPos = startPos + walkDirection * walkDistance;
-        isEntering = true;
+        elapsed += Time.deltaTime;
+        float t = walkDuration > 0f ? Mathf.Clamp01(elapsed / walkDuration) : 1f;
+        transform.position = Vector3.Lerp(startPos, targetPos, t);
 
-        if (anim != null)
+        if (t >= 1f || Vector3.Distance(transform.position, targetPos) <= 0.001f)
         {
-            anim.SetBool(isMovingParam, true);
-            anim.SetFloat(moveXParam, walkDirection.x);
-            anim.SetFloat(moveYParam, walkDirection.y);
-        }
-    }
-
-    private void FixedUpdate()
-    {
-        if (!isEntering)
-        {
-            return;
-        }
-
-        Vector2 currentPos = rb != null ? rb.position : (Vector2)transform.position;
-        Vector2 step = walkDirection * (walkSpeed * Time.fixedDeltaTime);
-        Vector2 nextPos = currentPos + step;
-
-       float distanceMoved = Vector2.Distance(startPos, currentPos);
-        if (distanceMoved >= walkDistance)
-        {
-        FinishEntrance();
-        return;
-        }
-
-        if (rb != null)
-        {
-            rb.MovePosition(nextPos);
-        }
-        else
-        {
-            transform.position = nextPos;
+            FinishEntrance();
         }
     }
 
     private void FinishEntrance()
     {
-        Camera mainCam = Camera.main;
-        Vector3 camPosBefore = mainCam != null ? mainCam.transform.position : Vector3.zero;
-        Vector2 rbPosBeforeSnap = rb != null ? rb.position : (Vector2)transform.position;
-        Vector2 trPosBeforeSnap = transform.position;
+        if (!isWalking) return;
 
-        Debug.Log(
-            $"[EntranceWalk End @ t={Time.time:F2}s] " +
-            $"startPos={startPos}, finalPos={finalPos}, " +
-            $"rbPosBefore={rbPosBeforeSnap}, trPosBefore={trPosBeforeSnap}, " +
-            $"camPosBefore={camPosBefore}"
-        );
+        isWalking = false;
+        transform.position = targetPos;
 
-        if (rb != null)
-        {
-            rb.MovePosition(finalPos);
-            rb.position = finalPos;
-        }
-        else
-        {
-            transform.position = finalPos;
-        }
-
-        isEntering = false;
-
-        if (anim != null)
-        {
-            anim.SetBool(isMovingParam, false);
-            anim.SetFloat(moveXParam, walkDirection.x);
-            anim.SetFloat(moveYParam, walkDirection.y);
-        }
-
-        if (movementScript != null)
-        {
-            movementScript.enabled = true;
-        }
-
-        if (cameraFollowScript != null)
-        {
-            cameraFollowScript.enabled = true;
-        }
-
-        Vector3 camPosAfter = mainCam != null ? mainCam.transform.position : Vector3.zero;
-
-        Debug.Log(
-            $"[EntranceWalk After Handoff] " +
-            $"trPosAfter={transform.position}, camPosAfter={camPosAfter}, " +
-            $"moveEnabled={movementScript?.enabled}, camFollowEnabled={cameraFollowScript?.enabled}"
-        );
+        if (movementScript != null) movementScript.enabled = true;
+        if (attackScript != null) attackScript.enabled = true;
+        if (cameraFollowScript != null) cameraFollowScript.enabled = true;
 
         enabled = false;
     }

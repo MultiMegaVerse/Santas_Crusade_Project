@@ -227,14 +227,32 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 778b63ff6ec4d9946944660c52694c5c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EntranceWalk
-  walkDirection: {x: 0, y: -1}
-  walkSpeed: 0.5
-  walkDistance: 1.5
+  startOffset: {x: 0, y: -2.5, z: 0}
+  walkDuration: 1.5
   movementScript: {fileID: 367763710}
+  attackScript: {fileID: 367763721}
   cameraFollowScript: {fileID: 0}
-  isMovingParam: IsMoving
-  moveXParam: MoveX
-  moveYParam: MoveY
+--- !u!114 &367763721
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 367763709}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9aa70cf970a0b5547845c459f5c305e9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SantaSwordAttack
+  anim: {fileID: 0}
+  swordHitbox: {fileID: 1107149386}
+  movementScript: {fileID: 367763710}
+  attackTriggerName: Attack
+  swingStartDelay: 0.05
+  hitboxActiveTime: 0.18
+  attackCooldown: 0.35
+  hitboxOffset: 0.45
+  lockMovementDuringSwing: 1
 --- !u!1 &371540442
 GameObject:
   m_ObjectHideFlags: 0
@@ -463,9 +481,9 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0.019909503
+    x: 0
     y: 0
-    width: 0.9604827
+    width: 1
     height: 1
   near clip plane: 0.3
   far clip plane: 1000
@@ -821,6 +839,84 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!1 &1107149385
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1107149387}
+  - component: {fileID: 1107149386}
+  m_Layer: 0
+  m_Name: SwordHitbox
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!61 &1107149386
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1107149385}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1, y: 1}
+  m_EdgeRadius: 0
+--- !u!4 &1107149387
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1107149385}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.316, y: 0.316, z: 0}
+  m_LocalScale: {x: 0.43033594, y: 0.134375, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 367763713}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1385228165
 GameObject:
   m_ObjectHideFlags: 0
@@ -1363,7 +1459,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 5401411977282815652, guid: d4f9a27d2d3a28441a453d6be872721a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1107149387}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 8948864374680363068, guid: d4f9a27d2d3a28441a453d6be872721a, type: 3}
       insertIndex: -1
@@ -1377,6 +1476,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8948864374680363068, guid: d4f9a27d2d3a28441a453d6be872721a, type: 3}
       insertIndex: -1
       addedObject: {fileID: 367763720}
+    - targetCorrespondingSourceObject: {fileID: 8948864374680363068, guid: d4f9a27d2d3a28441a453d6be872721a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 367763721}
   m_SourcePrefab: {fileID: 100100000, guid: d4f9a27d2d3a28441a453d6be872721a, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
