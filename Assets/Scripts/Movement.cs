@@ -50,7 +50,7 @@ public class Movement : MonoBehaviour
         }
         else
         {
-            transform.position += (Vector3)(moveInput * speed * Time.deltaTime);
+            transform.position += (Vector3)(moveInput * speed * Time.fixedDeltaTime);
         }
     }
 }
