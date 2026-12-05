@@ -227,7 +227,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 778b63ff6ec4d9946944660c52694c5c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EntranceWalk
-  startOffset: {x: 0, y: -2.5, z: 0}
+  startOffset: {x: 0, y: -1.5, z: 0}
   walkDuration: 1.5
   movementScript: {fileID: 367763710}
   attackScript: {fileID: 367763721}
@@ -481,9 +481,9 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0
+    x: 0.019909503
     y: 0
-    width: 1
+    width: 0.9604827
     height: 1
   near clip plane: 0.3
   far clip plane: 1000
@@ -855,7 +855,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!61 &1107149386
 BoxCollider2D:
   m_ObjectHideFlags: 0
