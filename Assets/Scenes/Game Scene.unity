@@ -6802,15 +6802,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GrinchMinion
   doorSpawnPoint: {fileID: 0}
   entryPoint: {fileID: 0}
-  moveSpeed: 2.5
-  stealRadius: 0.6
+  moveSpeed: 1
+  stealRadius: 0.5
   arrivalThreshold: 0.12
   stolenPresentVisual: {fileID: 0}
   maxHits: 2
-  knockbackForce: 6
+  knockbackForce: 1
   stunDuration: 0.4
   respawnAfterDefeat: 1
-  respawnDelay: 4
+  respawnDelay: 3
 --- !u!1 &1239233729
 GameObject:
   m_ObjectHideFlags: 0
