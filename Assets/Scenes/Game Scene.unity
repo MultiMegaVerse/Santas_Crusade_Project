@@ -1105,7 +1105,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PresentTracker
   grinchMinion: {fileID: 1215582030}
   presentsNeededToEnter: 1
-  recoverTimeLimit: 10
+  recoverTimeLimit: 3
   delayAfterLostBeforeNextRun: 1.5
   targetPresentCount: 30
 --- !u!4 &115160426
@@ -6803,14 +6803,14 @@ MonoBehaviour:
   doorSpawnPoint: {fileID: 1189712247}
   entryPoint: {fileID: 536390671}
   moveSpeed: 1
-  stealRadius: 0.5
+  stealRadius: 0.1
   arrivalThreshold: 0.12
   stolenPresentVisual: {fileID: 0}
   maxHits: 2
   knockbackForce: 1
   stunDuration: 0.4
   respawnAfterDefeat: 1
-  respawnDelay: 3
+  respawnDelay: 1
 --- !u!1 &1239233729
 GameObject:
   m_ObjectHideFlags: 0
