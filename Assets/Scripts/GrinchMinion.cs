@@ -4,9 +4,12 @@ using UnityEngine;
 [RequireComponent(typeof(Rigidbody2D))]
 public class GrinchMinion : MonoBehaviour
 {
-    [Header("Movement & Theft")]
+    [Header("Door & Movement")]
+    public Transform doorSpawnPoint;
+    public Transform entryPoint;
     public float moveSpeed = 2.5f;
     public float stealRadius = 0.6f;
+    public float arrivalThreshold = 0.12f;
     public Transform stolenPresentVisual;
 
     [Header("Santa Hit Reaction")]
@@ -22,21 +25,26 @@ public class GrinchMinion : MonoBehaviour
     private PresentSpot targetSpot;
     private Vector3 spawnPosition;
     private Coroutine activeRespawnRoutine;
+
     private bool hasStolenPresent;
+    private bool isEnteringFromDoor;
+    private bool isActiveRun;
     private int currentHits;
     private float stunTimer;
     private bool isDefeated;
 
+    public bool IsRunning => isActiveRun && !isDefeated;
+
     private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
-        spawnPosition = transform.position;
+        spawnPosition = doorSpawnPoint != null ? doorSpawnPoint.position : transform.position;
         ResetMinionState();
     }
 
     private void OnEnable()
     {
-        if (isDefeated && activeRespawnRoutine == null)
+        if (isDefeated && activeRespawnRoutine == null && respawnAfterDefeat)
         {
             activeRespawnRoutine = StartCoroutine(RespawnRoutine());
         }
@@ -51,9 +59,49 @@ public class GrinchMinion : MonoBehaviour
         }
     }
 
-    private void FixedUpdate()
+    public void StartEntranceOnly()
     {
         if (isDefeated || !gameObject.activeInHierarchy) return;
+        if (isActiveRun) return;
+
+        isActiveRun = true;
+        isEnteringFromDoor = entryPoint != null;
+        hasStolenPresent = false;
+        targetSpot = null;
+
+        if (doorSpawnPoint != null)
+        {
+            transform.position = doorSpawnPoint.position;
+        }
+    }
+
+    public void StartStealRun(PresentSpot spot)
+    {
+        if (isDefeated || spot == null || !spot.HasPresent) return;
+
+        bool wasInactive = !gameObject.activeSelf;
+        gameObject.SetActive(true);
+        isActiveRun = true;
+        hasStolenPresent = false;
+        stunTimer = 0f;
+        targetSpot = spot;
+
+        Vector3 doorPos = doorSpawnPoint != null ? doorSpawnPoint.position : spawnPosition;
+        if (wasInactive || Vector2.Distance(transform.position, doorPos) <= arrivalThreshold)
+        {
+            transform.position = doorPos;
+            isEnteringFromDoor = entryPoint != null;
+        }
+
+        if (rb != null)
+        {
+            rb.linearVelocity = Vector2.zero;
+        }
+    }
+
+    private void FixedUpdate()
+    {
+        if (isDefeated || !gameObject.activeInHierarchy || rb == null) return;
 
         if (stunTimer > 0f)
         {
@@ -61,6 +109,29 @@ public class GrinchMinion : MonoBehaviour
             return;
         }
 
+        if (!isActiveRun)
+        {
+            rb.linearVelocity = Vector2.zero;
+            return;
+        }
+
+        // Step 1: Walk into the room from the door to entryPoint
+        if (isEnteringFromDoor && entryPoint != null)
+        {
+            Vector2 toEntry = (Vector2)entryPoint.position - (Vector2)transform.position;
+            if (toEntry.magnitude <= arrivalThreshold)
+            {
+                isEnteringFromDoor = false;
+                rb.linearVelocity = Vector2.zero;
+            }
+            else
+            {
+                MoveToward(entryPoint.position);
+                return;
+            }
+        }
+
+        // Step 2: Move to targetSpot and steal
         if (!hasStolenPresent)
         {
             if (targetSpot == null || !targetSpot.HasPresent)
@@ -70,27 +141,59 @@ public class GrinchMinion : MonoBehaviour
 
             if (targetSpot != null)
             {
-                Vector2 toSpot = targetSpot.transform.position - transform.position;
+                Vector2 toSpot = (Vector2)targetSpot.transform.position - (Vector2)transform.position;
                 if (toSpot.magnitude <= stealRadius)
                 {
                     StealFromSpot(targetSpot);
                 }
                 else
                 {
-                    rb.linearVelocity = toSpot.normalized * moveSpeed;
+                    MoveToward(targetSpot.transform.position);
                 }
             }
             else
             {
-                rb.linearVelocity = Vector2.zero;
+                // No placed presents available right now: head back to door and exit
+                hasStolenPresent = true;
             }
         }
+        // Step 3: After stealing (or if no valid spot remains), walk back to the door and exit
         else
         {
-            Vector2 escapeDir = targetSpot != null
-                ? ((Vector2)transform.position - (Vector2)targetSpot.transform.position).normalized
-                : Vector2.up;
-            rb.linearVelocity = escapeDir * moveSpeed;
+            Vector3 exitPos = doorSpawnPoint != null ? doorSpawnPoint.position : spawnPosition;
+            Vector2 toExit = (Vector2)exitPos - (Vector2)transform.position;
+
+            if (toExit.magnitude <= arrivalThreshold)
+            {
+                rb.linearVelocity = Vector2.zero;
+                isActiveRun = false;
+                hasStolenPresent = false;
+                targetSpot = null;
+
+                if (stolenPresentVisual != null)
+                {
+                    stolenPresentVisual.gameObject.SetActive(false);
+                }
+
+                gameObject.SetActive(false);
+            }
+            else
+            {
+                MoveToward(exitPos);
+            }
+        }
+    }
+
+    private void MoveToward(Vector3 destination)
+    {
+        Vector2 dir = ((Vector2)destination - (Vector2)transform.position).normalized;
+        rb.linearVelocity = dir * moveSpeed;
+
+        if (Mathf.Abs(dir.x) > 0.01f)
+        {
+            Vector3 scale = transform.localScale;
+            scale.x = Mathf.Abs(scale.x) * (dir.x > 0f ? 1f : -1f);
+            transform.localScale = scale;
         }
     }
 
@@ -114,7 +217,7 @@ public class GrinchMinion : MonoBehaviour
                 targetSpot.PlacePresent();
                 if (PresentTracker.Instance != null)
                 {
-                    PresentTracker.Instance.RegisterPresentRecovered();
+                    PresentTracker.Instance.RegisterPresentRecovered(targetSpot);
                 }
             }
 
@@ -136,6 +239,7 @@ public class GrinchMinion : MonoBehaviour
     private IEnumerator DefeatAndRespawnRoutine()
     {
         isDefeated = true;
+        isActiveRun = false;
         rb.linearVelocity = Vector2.zero;
         SetVisualsAndCollidersEnabled(false);
 
@@ -147,6 +251,7 @@ public class GrinchMinion : MonoBehaviour
     private IEnumerator RespawnRoutine()
     {
         isDefeated = true;
+        isActiveRun = false;
         SetVisualsAndCollidersEnabled(false);
 
         yield return new WaitForSeconds(respawnDelay);
@@ -156,11 +261,18 @@ public class GrinchMinion : MonoBehaviour
 
     private void FinishRespawn()
     {
-        transform.position = spawnPosition;
+        transform.position = doorSpawnPoint != null ? doorSpawnPoint.position : spawnPosition;
         ResetMinionState();
         SetVisualsAndCollidersEnabled(true);
         isDefeated = false;
         activeRespawnRoutine = null;
+
+        targetSpot = FindNearestPlacedSpot();
+        if (targetSpot != null)
+        {
+            isEnteringFromDoor = entryPoint != null;
+            isActiveRun = true;
+        }
     }
 
     private void ResetMinionState()
@@ -168,6 +280,8 @@ public class GrinchMinion : MonoBehaviour
         currentHits = 0;
         stunTimer = 0f;
         hasStolenPresent = false;
+        isEnteringFromDoor = false;
+        isActiveRun = false;
         targetSpot = null;
 
         if (rb != null)
@@ -197,13 +311,13 @@ public class GrinchMinion : MonoBehaviour
 
     private PresentSpot FindNearestPlacedSpot()
     {
-        PresentSpot[] spots = FindObjectsByType<PresentSpot>(FindObjectsInactive.Exclude, FindObjectsSortMode.None);
+        PresentSpot[] spots = FindObjectsByType<PresentSpot>(FindObjectsInactive.Exclude);
         PresentSpot best = null;
         float bestDist = float.MaxValue;
 
         foreach (PresentSpot spot in spots)
         {
-            if (!spot.HasPresent || spot.assignedPresent == null) continue;
+            if (spot == null || !spot.HasPresent || spot.assignedPresent == null) continue;
             float dist = Vector2.Distance(transform.position, spot.transform.position);
             if (dist < bestDist)
             {
@@ -228,7 +342,7 @@ public class GrinchMinion : MonoBehaviour
 
         if (PresentTracker.Instance != null)
         {
-            PresentTracker.Instance.RegisterPresentStolen();
+            PresentTracker.Instance.RegisterPresentStolen(spot);
         }
     }
 }
