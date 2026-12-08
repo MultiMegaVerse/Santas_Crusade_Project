@@ -168,7 +168,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 20496008}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 2144077672}
-  holdDuration: 0.5
+  holdDuration: 1
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &20496008
@@ -649,7 +649,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 59814465}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 526095903}
-  holdDuration: 0.5
+  holdDuration: 1
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &59814465
@@ -807,7 +807,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 91559288}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 2035709740}
-  holdDuration: 0.5
+  holdDuration: 1
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &91559288
@@ -965,7 +965,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 106124626}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 1001903477}
-  holdDuration: 0.5
+  holdDuration: 1
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &106124626
@@ -1074,11 +1074,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
-<<<<<<< HEAD
 --- !u!1 &163024362
-=======
---- !u!1 &205408988
->>>>>>> 4abe8f8ff2bc747b2079bcebef67daab617472a1
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1086,51 +1082,22 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-<<<<<<< HEAD
   - component: {fileID: 163024363}
   - component: {fileID: 163024365}
   - component: {fileID: 163024364}
   m_Layer: 0
   m_Name: ottoman
-=======
-  - component: {fileID: 205408990}
-  - component: {fileID: 205408989}
-  m_Layer: 0
-  m_Name: PresentTracker
->>>>>>> 4abe8f8ff2bc747b2079bcebef67daab617472a1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
-<<<<<<< HEAD
 --- !u!4 &163024363
-=======
---- !u!114 &205408989
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 205408988}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d39106aa500e41641b2667bd91ff5cc3, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PresentTracker
-  grinchMinion: {fileID: 613981866}
-  presentsNeededToEnter: 1
-  recoverTimeLimit: 10
-  delayAfterLostBeforeNextRun: 1.5
-  targetPresentCount: 30
---- !u!4 &205408990
->>>>>>> 4abe8f8ff2bc747b2079bcebef67daab617472a1
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-<<<<<<< HEAD
   m_GameObject: {fileID: 163024362}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
@@ -1246,17 +1213,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 1
   m_BlendShapeWeights: []
-=======
-  m_GameObject: {fileID: 205408988}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.28955, y: -1.39807, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
->>>>>>> 4abe8f8ff2bc747b2079bcebef67daab617472a1
 --- !u!1 &245288649
 GameObject:
   m_ObjectHideFlags: 0
@@ -1490,7 +1446,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 282725945}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 1362370401}
-  holdDuration: 0.5
+  holdDuration: 1
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &282725945
@@ -1648,7 +1604,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 322222598}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 249687085}
-  holdDuration: 0.5
+  holdDuration: 1
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &322222598
@@ -1806,7 +1762,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 344859475}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 1356151696}
-  holdDuration: 0.5
+  holdDuration: 1
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &344859475
@@ -2102,7 +2058,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SantaSwordAttack
   anim: {fileID: 0}
-  swordHitbox: {fileID: 0}
+  swordHitbox: {fileID: 1107149386}
   movementScript: {fileID: 367763710}
   attackTriggerName: Attack
   swingStartDelay: 0.05
@@ -2110,23 +2066,6 @@ MonoBehaviour:
   attackCooldown: 0.35
   hitboxOffset: 0.45
   lockMovementDuringSwing: 1
---- !u!114 &367763724
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 367763709}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9abec4a5e1c6b4840b02f2b5923a765c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SantaSwordHitbox
-  attackRange: 1
-  boxSize: {x: 1, y: 1}
-  hitCooldown: 0.2
-  listenForAttackKey: 1
-  attackKey: 323
 --- !u!1 &371540442
 GameObject:
   m_ObjectHideFlags: 0
@@ -2348,7 +2287,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 403304660}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 843322578}
-  holdDuration: 0.5
+  holdDuration: 1
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &403304660
@@ -2506,7 +2445,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 421376347}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 978272651}
-  holdDuration: 0.5
+  holdDuration: 1
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &421376347
@@ -2763,17 +2702,10 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-<<<<<<< HEAD
     x: 0.06904906
     y: 0
     width: 0.86143076
     height: 1.0012516
-=======
-    x: 0
-    y: 0
-    width: 1
-    height: 1
->>>>>>> 4abe8f8ff2bc747b2079bcebef67daab617472a1
   near clip plane: 0.3
   far clip plane: 1000
   field of view: 60
@@ -3082,7 +3014,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 464271357}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 1125321784}
-  holdDuration: 0.5
+  holdDuration: 1
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &464271357
@@ -3240,7 +3172,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 465578261}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 1662415483}
-  holdDuration: 0.5
+  holdDuration: 1
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &465578261
@@ -3398,7 +3330,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 492803956}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 981667904}
-  holdDuration: 0.5
+  holdDuration: 1
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &492803956
@@ -3926,7 +3858,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 536176037}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 440593496}
-  holdDuration: 0.5
+  holdDuration: 1
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &536176037
@@ -4084,7 +4016,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 544538328}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 1019837599}
-  holdDuration: 0.5
+  holdDuration: 1
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &544538328
@@ -4193,11 +4125,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
-<<<<<<< HEAD
 --- !u!1 &545246829
-=======
---- !u!1 &582918474
->>>>>>> 4abe8f8ff2bc747b2079bcebef67daab617472a1
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -4205,33 +4133,22 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-<<<<<<< HEAD
   - component: {fileID: 545246830}
   - component: {fileID: 545246832}
   - component: {fileID: 545246831}
   m_Layer: 0
   m_Name: poinsettia
-=======
-  - component: {fileID: 582918475}
-  m_Layer: 0
-  m_Name: DoorEntryPoint
->>>>>>> 4abe8f8ff2bc747b2079bcebef67daab617472a1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
-<<<<<<< HEAD
 --- !u!4 &545246830
-=======
---- !u!4 &582918475
->>>>>>> 4abe8f8ff2bc747b2079bcebef67daab617472a1
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-<<<<<<< HEAD
   m_GameObject: {fileID: 545246829}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
@@ -4243,83 +4160,11 @@ Transform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!61 &545246831
 BoxCollider2D:
-=======
-  m_GameObject: {fileID: 582918474}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -11.34, y: 0.31, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &613981862 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 450190558819023014, guid: 57b6810158cc8eb48b429820a852353e, type: 3}
-  m_PrefabInstance: {fileID: 885292384739627287}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &613981866
-MonoBehaviour:
->>>>>>> 4abe8f8ff2bc747b2079bcebef67daab617472a1
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-<<<<<<< HEAD
   m_GameObject: {fileID: 545246829}
-=======
-  m_GameObject: {fileID: 613981862}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2167fd3385ae6ed47adfbcdd359ca2e9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GrinchMinion
-  doorSpawnPoint: {fileID: 1538292969}
-  entryPoint: {fileID: 582918475}
-  moveSpeed: 1
-  stealRadius: 0.5
-  arrivalThreshold: 0.12
-  stolenPresentVisual: {fileID: 0}
-  maxHits: 2
-  knockbackForce: 1
-  stunDuration: 0.4
-  respawnAfterDefeat: 1
-  respawnDelay: 3
---- !u!50 &613981867
-Rigidbody2D:
-  serializedVersion: 5
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 613981862}
-  m_BodyType: 0
-  m_Simulated: 1
-  m_UseFullKinematicContacts: 0
-  m_UseAutoMass: 0
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_GravityScale: 0
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_Interpolate: 0
-  m_SleepingMode: 1
-  m_CollisionDetection: 0
-  m_Constraints: 4
---- !u!70 &613981868
-CapsuleCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 613981862}
->>>>>>> 4abe8f8ff2bc747b2079bcebef67daab617472a1
   m_Enabled: 1
   serializedVersion: 3
   m_Density: 1
@@ -4343,7 +4188,6 @@ CapsuleCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-<<<<<<< HEAD
   m_IsTrigger: 0
   m_UsedByEffector: 0
   m_CompositeOperation: 0
@@ -4363,22 +4207,10 @@ CapsuleCollider2D:
 --- !u!212 &545246832
 SpriteRenderer:
   serializedVersion: 3
-=======
-  m_IsTrigger: 1
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0.028014421, y: 0.42763007}
-  m_Size: {x: 0.55177355, y: 0.8085699}
-  m_Direction: 0
---- !u!114 &613981869
-MonoBehaviour:
->>>>>>> 4abe8f8ff2bc747b2079bcebef67daab617472a1
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-<<<<<<< HEAD
   m_GameObject: {fileID: 545246829}
   m_Enabled: 1
   m_CastShadows: 0
@@ -4432,23 +4264,6 @@ MonoBehaviour:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 1
   m_BlendShapeWeights: []
-=======
-  m_GameObject: {fileID: 613981862}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 51a7471184914894586f867893fd1280, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GrinchDoorEntrance
-  doorSpawnPoint: {fileID: 1538292969}
-  entryTargetPoint: {fileID: 582918475}
-  moveSpeed: 1
-  arrivalThreshold: 0.05
-  stealPauseDuration: 1
-  disableObjectOnExit: 1
-  scriptsToDisableWhileBusy: []
-  animator: {fileID: 0}
-  walkBoolName: 
->>>>>>> 4abe8f8ff2bc747b2079bcebef67daab617472a1
 --- !u!1 &649979368
 GameObject:
   m_ObjectHideFlags: 0
@@ -5204,55 +5019,6 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
---- !u!1 &775328397
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 775328398}
-  - component: {fileID: 775328399}
-  m_Layer: 5
-  m_Name: HUDController
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &775328398
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 775328397}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1923454472}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 100, y: 100}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &775328399
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 775328397}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0306bd529908563448a716a906861b17, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PresentHUD
-  statusText: {fileID: 1993144090}
 --- !u!1 &837515218
 GameObject:
   m_ObjectHideFlags: 0
@@ -5472,7 +5238,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 880449966}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 1345846988}
-  holdDuration: 0.5
+  holdDuration: 1
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &880449966
@@ -5630,7 +5396,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 891201494}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 649979369}
-  holdDuration: 0.5
+  holdDuration: 1
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &891201494
@@ -5788,7 +5554,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 909331487}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 691251033}
-  holdDuration: 0.5
+  holdDuration: 1
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &909331487
@@ -6514,7 +6280,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 1107122012}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 1723773861}
-  holdDuration: 0.5
+  holdDuration: 1
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &1107122012
@@ -6623,6 +6389,84 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!1 &1107149385
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1107149387}
+  - component: {fileID: 1107149386}
+  m_Layer: 0
+  m_Name: SwordHitbox
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!61 &1107149386
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1107149385}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1, y: 1}
+  m_EdgeRadius: 0
+--- !u!4 &1107149387
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1107149385}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.316, y: 0.316, z: 0}
+  m_LocalScale: {x: 0.43033594, y: 0.134375, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 367763713}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1125321783
 GameObject:
   m_ObjectHideFlags: 0
@@ -6962,7 +6806,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 1239233732}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 745690574}
-  holdDuration: 0.5
+  holdDuration: 1
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!1 &1295401570
@@ -7245,7 +7089,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 1318770986}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 1155074635}
-  holdDuration: 0.5
+  holdDuration: 1
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &1318770986
@@ -7679,7 +7523,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 1368107226}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 700952066}
-  holdDuration: 0.5
+  holdDuration: 1
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &1368107226
@@ -8014,7 +7858,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 1490870470}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 53717677}
-  holdDuration: 0.5
+  holdDuration: 1
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &1490870470
@@ -8432,37 +8276,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 1
   m_BlendShapeWeights: []
---- !u!1 &1538292968
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1538292969}
-  m_Layer: 0
-  m_Name: DoorSpawnPoint
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1538292969
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1538292968}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -11.28, y: 2.69, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1560077224
 GameObject:
   m_ObjectHideFlags: 0
@@ -8590,7 +8403,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 1564443453}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 1943550218}
-  holdDuration: 0.5
+  holdDuration: 1
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &1564443453
@@ -9350,7 +9163,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 1790384360}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 1295401571}
-  holdDuration: 0.5
+  holdDuration: 1
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &1790384360
@@ -9586,7 +9399,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 1823495698}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 245288650}
-  holdDuration: 0.5
+  holdDuration: 1
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &1823495698
@@ -9883,7 +9696,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 1854843830}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 36873803}
-  holdDuration: 0.5
+  holdDuration: 1
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &1854843830
@@ -10041,7 +9854,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 1867731653}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 710811550}
-  holdDuration: 0.5
+  holdDuration: 1
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &1867731653
@@ -10199,7 +10012,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 1904211254}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 1520549241}
-  holdDuration: 0.5
+  holdDuration: 1
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &1904211254
@@ -10386,7 +10199,7 @@ Canvas:
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
   m_UseReflectionProbes: 0
-  m_AdditionalShaderChannelsFlag: 25
+  m_AdditionalShaderChannelsFlag: 0
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
   m_SortingOrder: 0
@@ -10402,9 +10215,7 @@ RectTransform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 0, y: 0, z: 0}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1993144089}
-  - {fileID: 775328398}
+  m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -10461,7 +10272,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 1935921672}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 1632606057}
-  holdDuration: 0.5
+  holdDuration: 1
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &1935921672
@@ -10711,7 +10522,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 1970650360}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 2070818126}
-  holdDuration: 0.5
+  holdDuration: 1
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &1970650360
@@ -10820,11 +10631,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
-<<<<<<< HEAD
 --- !u!1 &2022388492
-=======
---- !u!1 &1993144088
->>>>>>> 4abe8f8ff2bc747b2079bcebef67daab617472a1
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -10832,36 +10639,22 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-<<<<<<< HEAD
   - component: {fileID: 2022388493}
   - component: {fileID: 2022388495}
   - component: {fileID: 2022388494}
   m_Layer: 0
   m_Name: christmas_tree_0
-=======
-  - component: {fileID: 1993144089}
-  - component: {fileID: 1993144091}
-  - component: {fileID: 1993144090}
-  m_Layer: 5
-  m_Name: PresentTracker
->>>>>>> 4abe8f8ff2bc747b2079bcebef67daab617472a1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
-<<<<<<< HEAD
 --- !u!4 &2022388493
 Transform:
-=======
---- !u!224 &1993144089
-RectTransform:
->>>>>>> 4abe8f8ff2bc747b2079bcebef67daab617472a1
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-<<<<<<< HEAD
   m_GameObject: {fileID: 2022388492}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
@@ -10873,28 +10666,10 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!61 &2022388494
 BoxCollider2D:
-=======
-  m_GameObject: {fileID: 1993144088}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1923454472}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 698, y: 414}
-  m_SizeDelta: {x: 200, y: 50}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &1993144090
-MonoBehaviour:
->>>>>>> 4abe8f8ff2bc747b2079bcebef67daab617472a1
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-<<<<<<< HEAD
   m_GameObject: {fileID: 2022388492}
   m_Enabled: 1
   serializedVersion: 3
@@ -10938,101 +10713,10 @@ MonoBehaviour:
 --- !u!212 &2022388495
 SpriteRenderer:
   serializedVersion: 3
-=======
-  m_GameObject: {fileID: 1993144088}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_text: New Text
-  m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_fontSharedMaterials: []
-  m_fontMaterial: {fileID: 0}
-  m_fontMaterials: []
-  m_fontColor32:
-    serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
-  m_enableVertexGradient: 0
-  m_colorMode: 3
-  m_fontColorGradient:
-    topLeft: {r: 1, g: 1, b: 1, a: 1}
-    topRight: {r: 1, g: 1, b: 1, a: 1}
-    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
-    bottomRight: {r: 1, g: 1, b: 1, a: 1}
-  m_fontColorGradientPreset: {fileID: 0}
-  m_spriteAsset: {fileID: 0}
-  m_tintAllSprites: 0
-  m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: -1183493901
-  m_overrideHtmlColors: 0
-  m_faceColor:
-    serializedVersion: 2
-    rgba: 4294967295
-  m_fontSize: 36
-  m_fontSizeBase: 36
-  m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
-  m_fontStyle: 0
-  m_HorizontalAlignment: 1
-  m_VerticalAlignment: 256
-  m_textAlignment: 65535
-  m_characterSpacing: 0
-  m_characterHorizontalScale: 1
-  m_wordSpacing: 0
-  m_lineSpacing: 0
-  m_lineSpacingMax: 0
-  m_paragraphSpacing: 0
-  m_charWidthMaxAdj: 0
-  m_TextWrappingMode: 1
-  m_wordWrappingRatios: 0.4
-  m_overflowMode: 0
-  m_linkedTextComponent: {fileID: 0}
-  parentLinkedComponent: {fileID: 0}
-  m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
-  m_enableExtraPadding: 0
-  checkPaddingRequired: 0
-  m_isRichText: 1
-  m_EmojiFallbackSupport: 1
-  m_parseCtrlCharacters: 1
-  m_isOrthographic: 1
-  m_isCullingEnabled: 0
-  m_horizontalMapping: 0
-  m_verticalMapping: 0
-  m_uvLineOffset: 0
-  m_geometrySortingOrder: 0
-  m_IsTextObjectScaleStatic: 0
-  m_VertexBufferAutoSizeReduction: 0
-  m_useMaxVisibleDescender: 1
-  m_pageToDisplay: 1
-  m_margin: {x: -444.7503, y: 0, z: 0, w: 0}
-  m_isUsingLegacyAnimationComponent: 0
-  m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
-  m_baseMaterial: {fileID: 0}
-  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
---- !u!222 &1993144091
-CanvasRenderer:
->>>>>>> 4abe8f8ff2bc747b2079bcebef67daab617472a1
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-<<<<<<< HEAD
   m_GameObject: {fileID: 2022388492}
   m_Enabled: 1
   m_CastShadows: 0
@@ -11086,10 +10770,6 @@ CanvasRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 1
   m_BlendShapeWeights: []
-=======
-  m_GameObject: {fileID: 1993144088}
-  m_CullTransparentMesh: 1
->>>>>>> 4abe8f8ff2bc747b2079bcebef67daab617472a1
 --- !u!1 &2035709739
 GameObject:
   m_ObjectHideFlags: 0
@@ -11658,11 +11338,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6245734576475874922, guid: 57b6810158cc8eb48b429820a852353e, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -11
+      value: -5.01
       objectReference: {fileID: 0}
     - target: {fileID: 6245734576475874922, guid: 57b6810158cc8eb48b429820a852353e, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 4.5
+      value: 0.35
       objectReference: {fileID: 0}
     - target: {fileID: 6245734576475874922, guid: 57b6810158cc8eb48b429820a852353e, type: 3}
       propertyPath: m_LocalPosition.z
@@ -11696,26 +11376,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 8454710661703015881, guid: 57b6810158cc8eb48b429820a852353e, type: 3}
-      propertyPath: m_SortingOrder
-      value: 3
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 450190558819023014, guid: 57b6810158cc8eb48b429820a852353e, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 613981867}
-    - targetCorrespondingSourceObject: {fileID: 450190558819023014, guid: 57b6810158cc8eb48b429820a852353e, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 613981866}
-    - targetCorrespondingSourceObject: {fileID: 450190558819023014, guid: 57b6810158cc8eb48b429820a852353e, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 613981868}
-    - targetCorrespondingSourceObject: {fileID: 450190558819023014, guid: 57b6810158cc8eb48b429820a852353e, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 613981869}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 57b6810158cc8eb48b429820a852353e, type: 3}
 --- !u!1001 &5096686413835052893
 PrefabInstance:
@@ -11836,7 +11500,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 5401411977282815652, guid: d4f9a27d2d3a28441a453d6be872721a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1107149387}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 8948864374680363068, guid: d4f9a27d2d3a28441a453d6be872721a, type: 3}
       insertIndex: -1
@@ -11853,9 +11520,6 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8948864374680363068, guid: d4f9a27d2d3a28441a453d6be872721a, type: 3}
       insertIndex: -1
       addedObject: {fileID: 367763721}
-    - targetCorrespondingSourceObject: {fileID: 8948864374680363068, guid: d4f9a27d2d3a28441a453d6be872721a, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 367763724}
   m_SourcePrefab: {fileID: 100100000, guid: d4f9a27d2d3a28441a453d6be872721a, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
@@ -11870,10 +11534,4 @@ SceneRoots:
   - {fileID: 885292384739627287}
   - {fileID: 1385228166}
   - {fileID: 5096686413835052893}
-<<<<<<< HEAD
   - {fileID: 1638149056}
-=======
-  - {fileID: 205408990}
-  - {fileID: 1538292969}
-  - {fileID: 582918475}
->>>>>>> 4abe8f8ff2bc747b2079bcebef67daab617472a1
