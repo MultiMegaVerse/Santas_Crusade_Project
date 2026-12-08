@@ -2817,10 +2817,10 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0
-    y: 0.10135135
-    width: 0.57866186
-    height: 0.6081081
+    x: 0.024412297
+    y: 0
+    width: 0.9515773
+    height: 1
   near clip plane: 0.3
   far clip plane: 1000
   field of view: 60
@@ -11637,11 +11637,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6245734576475874922, guid: 57b6810158cc8eb48b429820a852353e, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -5.01
+      value: -11.14
       objectReference: {fileID: 0}
     - target: {fileID: 6245734576475874922, guid: 57b6810158cc8eb48b429820a852353e, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.35
+      value: 4.82
       objectReference: {fileID: 0}
     - target: {fileID: 6245734576475874922, guid: 57b6810158cc8eb48b429820a852353e, type: 3}
       propertyPath: m_LocalPosition.z
