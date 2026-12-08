@@ -6802,15 +6802,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GrinchMinion
   doorSpawnPoint: {fileID: 1189712247}
   entryPoint: {fileID: 536390671}
-  moveSpeed: 20
+  moveSpeed: 1
   stealRadius: 0.1
-  arrivalThreshold: 0.12
+  arrivalThreshold: 0.1
   stolenPresentVisual: {fileID: 0}
   maxHits: 2
   knockbackForce: 1
   stunDuration: 0.4
   respawnAfterDefeat: 1
   respawnDelay: 1
+--- !u!4 &1215582035 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6245734576475874922, guid: 57b6810158cc8eb48b429820a852353e, type: 3}
+  m_PrefabInstance: {fileID: 885292384739627287}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1239233729
 GameObject:
   m_ObjectHideFlags: 0
@@ -11677,7 +11682,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 6245734576475874922, guid: 57b6810158cc8eb48b429820a852353e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 367763713}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 450190558819023014, guid: 57b6810158cc8eb48b429820a852353e, type: 3}
       insertIndex: -1
@@ -11746,7 +11754,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 0}
+    m_TransformParent: {fileID: 1215582035}
     m_Modifications:
     - target: {fileID: 3869888228628313373, guid: d4f9a27d2d3a28441a453d6be872721a, type: 3}
       propertyPath: m_SortingOrder
@@ -11754,11 +11762,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5401411977282815652, guid: d4f9a27d2d3a28441a453d6be872721a, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -10.95
+      value: 0.19000053
       objectReference: {fileID: 0}
     - target: {fileID: 5401411977282815652, guid: d4f9a27d2d3a28441a453d6be872721a, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.82
+      value: -3
       objectReference: {fileID: 0}
     - target: {fileID: 5401411977282815652, guid: d4f9a27d2d3a28441a453d6be872721a, type: 3}
       propertyPath: m_LocalPosition.z
@@ -11832,7 +11840,6 @@ SceneRoots:
   - {fileID: 387587358}
   - {fileID: 1017412856}
   - {fileID: 357827662}
-  - {fileID: 7817894107370590038}
   - {fileID: 885292384739627287}
   - {fileID: 1385228166}
   - {fileID: 5096686413835052893}
