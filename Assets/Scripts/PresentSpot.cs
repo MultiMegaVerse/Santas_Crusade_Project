@@ -1,5 +1,3 @@
-using UnityEngine;
-
 public class PresentSpot : MonoBehaviour
 {
 [Header("Spot Settings")]
@@ -123,6 +121,7 @@ holdProgressVisual.gameObject.SetActive(true);
 float t = Mathf.Clamp01(holdTimer / Mathf.Max(0.01f, holdDuration));
 holdProgressVisual.localScale = progressFullScale * t;
 }
+<<<<<<< Updated upstream
 
 private void ResetHoldProgress()
 {
@@ -163,3 +162,44 @@ ResetHoldProgress();
 }
 }
 
+=======
+
+private void ResetHoldProgress()
+{
+holdTimer = 0f;
+
+if (holdProgressVisual != null)
+{
+holdProgressVisual.localScale = Vector3.zero;
+holdProgressVisual.gameObject.SetActive(false);
+}
+}
+
+private void SetPlacedState(bool placed)
+{
+HasPresent = placed;
+
+if (highlightRenderer != null)
+{
+highlightRenderer.enabled = !placed;
+}
+}
+
+private void OnTriggerEnter2D(Collider2D other)
+{
+if (other.CompareTag("Player") || other.GetComponentInParent<Rigidbody2D>() != null && other.transform.root.CompareTag("Player"))
+{
+santaInRange = true;
+}
+}
+
+private void OnTriggerExit2D(Collider2D other)
+{
+if (other.CompareTag("Player") || other.transform.root.CompareTag("Player"))
+{
+santaInRange = false;
+ResetHoldProgress();
+}
+}
+}
+>>>>>>> Stashed changes
