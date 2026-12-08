@@ -34,8 +34,8 @@ public class PresentSpot : MonoBehaviour
         {
             assignedPresent.gameObject.SetActive(false);
         }
+
         SetPlacedState(false);
-        Debug.Log($"Start ran on {gameObject.name}");
     }
 
     private void Update()
@@ -88,16 +88,26 @@ public class PresentSpot : MonoBehaviour
             assignedPresent.position = transform.position;
             assignedPresent.localScale = placedScale;
             assignedPresent.gameObject.SetActive(true);
-            Debug.Log($"Placed {assignedPresent.name} at {assignedPresent.position}", assignedPresent);
+        }
+
+        if (PresentTracker.Instance != null)
+        {
+            PresentTracker.Instance.RefreshSpotCounts();
         }
     }
 
     public void ClearPlacedPresent()
     {
         SetPlacedState(false);
+
         if (assignedPresent != null)
         {
             assignedPresent.gameObject.SetActive(false);
+        }
+
+        if (PresentTracker.Instance != null)
+        {
+            PresentTracker.Instance.RefreshSpotCounts();
         }
     }
 
@@ -117,6 +127,7 @@ public class PresentSpot : MonoBehaviour
     private void ResetHoldProgress()
     {
         holdTimer = 0f;
+
         if (holdProgressVisual != null)
         {
             holdProgressVisual.localScale = Vector3.zero;
@@ -127,6 +138,7 @@ public class PresentSpot : MonoBehaviour
     private void SetPlacedState(bool placed)
     {
         HasPresent = placed;
+
         if (highlightRenderer != null)
         {
             highlightRenderer.enabled = !placed;
@@ -135,8 +147,7 @@ public class PresentSpot : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D other)
     {
-        Debug.Log($"Trigger entered by: {other.name} Tag: {other.tag} on {gameObject.name}");
-        if (other.CompareTag("Player"))
+        if (other.CompareTag("Player") || other.GetComponentInParent<Rigidbody2D>() != null && other.transform.root.CompareTag("Player"))
         {
             santaInRange = true;
         }
@@ -144,7 +155,7 @@ public class PresentSpot : MonoBehaviour
 
     private void OnTriggerExit2D(Collider2D other)
     {
-        if (other.CompareTag("Player"))
+        if (other.CompareTag("Player") || other.transform.root.CompareTag("Player"))
         {
             santaInRange = false;
             ResetHoldProgress();
