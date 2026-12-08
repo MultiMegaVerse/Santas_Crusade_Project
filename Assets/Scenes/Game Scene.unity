@@ -6802,7 +6802,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GrinchMinion
   doorSpawnPoint: {fileID: 1189712247}
   entryPoint: {fileID: 536390671}
-  moveSpeed: 1
+  moveSpeed: 20
   stealRadius: 0.1
   arrivalThreshold: 0.12
   stolenPresentVisual: {fileID: 0}
@@ -7662,7 +7662,7 @@ Transform:
   m_GameObject: {fileID: 1368107223}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 6.75, y: 1.65, z: -0.1}
+  m_LocalPosition: {x: 6.72, y: 1.35, z: -0.1}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -10663,7 +10663,7 @@ Transform:
   m_GameObject: {fileID: 1970650357}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 4.9, y: 1.69, z: -0.1}
+  m_LocalPosition: {x: 4.7, y: 1.26, z: -0.1}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
