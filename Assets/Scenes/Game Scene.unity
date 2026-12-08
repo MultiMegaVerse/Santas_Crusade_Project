@@ -168,7 +168,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 20496008}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 2144077672}
-  holdDuration: 1
+  holdDuration: 0.5
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &20496008
@@ -649,7 +649,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 59814465}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 526095903}
-  holdDuration: 1
+  holdDuration: 0.5
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &59814465
@@ -807,7 +807,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 91559288}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 2035709740}
-  holdDuration: 1
+  holdDuration: 0.5
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &91559288
@@ -965,7 +965,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 106124626}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 1001903477}
-  holdDuration: 1
+  holdDuration: 0.5
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &106124626
@@ -1495,7 +1495,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 282725945}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 1362370401}
-  holdDuration: 1
+  holdDuration: 0.5
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &282725945
@@ -1653,7 +1653,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 322222598}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 249687085}
-  holdDuration: 1
+  holdDuration: 0.5
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &322222598
@@ -1811,7 +1811,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 344859475}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 1356151696}
-  holdDuration: 1
+  holdDuration: 0.5
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &344859475
@@ -2353,7 +2353,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 403304660}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 843322578}
-  holdDuration: 1
+  holdDuration: 0.5
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &403304660
@@ -2560,7 +2560,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 421376347}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 978272651}
-  holdDuration: 1
+  holdDuration: 0.5
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &421376347
@@ -3129,7 +3129,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 464271357}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 1125321784}
-  holdDuration: 1
+  holdDuration: 0.5
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &464271357
@@ -3287,7 +3287,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 465578261}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 1662415483}
-  holdDuration: 1
+  holdDuration: 0.5
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &465578261
@@ -3445,7 +3445,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 492803956}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 981667904}
-  holdDuration: 1
+  holdDuration: 0.5
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &492803956
@@ -3973,7 +3973,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 536176037}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 440593496}
-  holdDuration: 1
+  holdDuration: 0.5
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &536176037
@@ -4162,7 +4162,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 544538328}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 1019837599}
-  holdDuration: 1
+  holdDuration: 0.5
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &544538328
@@ -5384,7 +5384,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 880449966}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 1345846988}
-  holdDuration: 1
+  holdDuration: 0.5
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &880449966
@@ -5542,7 +5542,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 891201494}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 649979369}
-  holdDuration: 1
+  holdDuration: 0.5
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &891201494
@@ -5700,7 +5700,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 909331487}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 691251033}
-  holdDuration: 1
+  holdDuration: 0.5
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &909331487
@@ -6426,7 +6426,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 1107122012}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 1723773861}
-  holdDuration: 1
+  holdDuration: 0.5
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &1107122012
@@ -6966,7 +6966,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 1239233732}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 745690574}
-  holdDuration: 1
+  holdDuration: 0.5
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!1 &1295401570
@@ -7249,7 +7249,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 1318770986}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 1155074635}
-  holdDuration: 1
+  holdDuration: 0.5
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &1318770986
@@ -7683,7 +7683,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 1368107226}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 700952066}
-  holdDuration: 1
+  holdDuration: 0.5
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &1368107226
@@ -8018,7 +8018,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 1490870470}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 53717677}
-  holdDuration: 1
+  holdDuration: 0.5
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &1490870470
@@ -8563,7 +8563,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 1564443453}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 1943550218}
-  holdDuration: 1
+  holdDuration: 0.5
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &1564443453
@@ -9323,7 +9323,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 1790384360}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 1295401571}
-  holdDuration: 1
+  holdDuration: 0.5
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &1790384360
@@ -9559,7 +9559,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 1823495698}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 245288650}
-  holdDuration: 1
+  holdDuration: 0.5
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &1823495698
@@ -9856,7 +9856,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 1854843830}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 36873803}
-  holdDuration: 1
+  holdDuration: 0.5
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &1854843830
@@ -10014,7 +10014,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 1867731653}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 710811550}
-  holdDuration: 1
+  holdDuration: 0.5
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &1867731653
@@ -10172,7 +10172,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 1904211254}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 1520549241}
-  holdDuration: 1
+  holdDuration: 0.5
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &1904211254
@@ -10434,7 +10434,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 1935921672}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 1632606057}
-  holdDuration: 1
+  holdDuration: 0.5
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &1935921672
@@ -10684,7 +10684,7 @@ MonoBehaviour:
   highlightRenderer: {fileID: 1970650360}
   holdProgressVisual: {fileID: 0}
   assignedPresent: {fileID: 2070818126}
-  holdDuration: 1
+  holdDuration: 0.5
   lockPresentAfterPlacement: 1
   placedScale: {x: 1, y: 1, z: 1}
 --- !u!212 &1970650360
