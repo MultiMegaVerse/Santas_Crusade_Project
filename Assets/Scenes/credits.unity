@@ -14956,7 +14956,7 @@ MonoBehaviour:
     Art:
     Ian ,Ethan
 
-    Programing: our programer
+    Programing: Tristan
 
 
 '
@@ -15025,7 +15025,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: -15.791086, z: -138.73633, w: -236.86694}
+  m_margin: {x: -12.702156, y: -15.791086, z: -173.66719, w: -236.86694}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
