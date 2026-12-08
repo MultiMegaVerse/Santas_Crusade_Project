@@ -2001,7 +2001,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5ffcc6b6e48b532459894aa1c7ac8f79, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Movement
-  speed: 6
+  speed: 1.2
 --- !u!4 &367763713 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5401411977282815652, guid: d4f9a27d2d3a28441a453d6be872721a, type: 3}

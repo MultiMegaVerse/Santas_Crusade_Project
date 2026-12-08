@@ -1,233 +1,282 @@
 using System;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
+#if UNITY_EDITOR
+using UnityEditor;
+#endif
 
 public class PresentTracker : MonoBehaviour
 {
-public static PresentTracker Instance { get; private set; }
+    public static PresentTracker Instance { get; private set; }
 
-[Header("Grinch Entrance & Steal Loop")]
-[SerializeField] private GrinchMinion grinchMinion;
-[SerializeField] private int presentsNeededToEnter = 1;
-[SerializeField] private float recoverTimeLimit = 10.0f;
-[SerializeField] private float delayAfterLostBeforeNextRun = 1.5f;
+    [Header("Grinch Entrance & Steal Loop")]
+    [SerializeField] private GrinchMinion grinchMinion;
+    [SerializeField] private int presentsNeededToEnter = 1;
+    [SerializeField] private float recoverTimeLimit = 10.0f;
+    [SerializeField] private float delayAfterLostBeforeNextRun = 1.5f;
 
-[Header("Win Condition")]
-[SerializeField] private int targetPresentCount = 30;
+    [Header("Win Condition & Credits Transition")]
+    [SerializeField] private int targetPresentCount = 30;
+    [SerializeField] private float creditsLoadDelay = 0.0f;
+#if UNITY_EDITOR
+    [SerializeField] private SceneAsset creditsSceneAsset;
+#endif
+    [SerializeField] private string creditsSceneName = "credits";
 
-public int PlacedCount { get; private set; }
-public int StolenCount { get; private set; }
-public int RecoveredCount { get; private set; }
-public int LostCount { get; private set; }
-public int TotalSpots { get; private set; }
-public bool HasWonGame { get; private set; }
+    public int PlacedCount { get; private set; }
+    public int StolenCount { get; private set; }
+    public int RecoveredCount { get; private set; }
+    public int LostCount { get; private set; }
+    public int TotalSpots { get; private set; }
+    public bool HasWonGame { get; private set; }
+    public bool IsTransitioningToCredits { get; private set; }
 
-public event Action OnGameWon;
-public event Action<PresentSpot> OnPresentBecameLost;
+    public event Action OnGameWon;
+    public event Action<PresentSpot> OnPresentBecameLost;
 
-private readonly List<PendingStolenPresent> pendingStolen = new List<PendingStolenPresent>();
-private PresentSpot lastTargetedSpot;
-private bool hasTriggeredInitialEntrance;
-private bool awaitingNextStealAfterLost;
-private float nextAllowedStealTime;
+    private readonly List<PendingStolenPresent> pendingStolen = new List<PendingStolenPresent>();
+    private readonly List<PresentSpot> allSpots = new List<PresentSpot>();
+    private bool hasTriggeredInitialEntrance;
+    private bool awaitingNextStealAfterLost;
+    private float nextAllowedStealTime;
 
-private struct PendingStolenPresent
-{
-public PresentSpot Spot;
-public float Deadline;
-}
+    private struct PendingStolenPresent
+    {
+        public PresentSpot Spot;
+        public float Deadline;
+    }
 
-private void Awake()
-{
-if (Instance != null && Instance != this)
-{
-Destroy(gameObject);
-return;
-}
+#if UNITY_EDITOR
+    private void OnValidate()
+    {
+        if (creditsSceneAsset != null)
+        {
+            creditsSceneName = creditsSceneAsset.name;
+        }
+    }
+#endif
 
-Instance = this;
-RefreshSpotCounts();
-}
+    private void Awake()
+    {
+        if (Instance != null && Instance != this)
+        {
+            Destroy(gameObject);
+            return;
+        }
 
-private void Update()
-{
-if (HasWonGame) return;
+        Instance = this;
+        CollectSceneSpots();
+        RefreshCounts();
+    }
 
-UpdatePendingStolenTimers();
-RefreshSpotCounts();
-CheckWinCondition();
-TryTriggerGrinchSteal();
-}
+    private void Start()
+    {
+        CollectSceneSpots();
+        RefreshCounts();
+        CheckWinCondition();
+    }
 
-private void UpdatePendingStolenTimers()
-{
-for (int i = pendingStolen.Count - 1; i >= 0; i--)
-{
-PendingStolenPresent item = pendingStolen[i];
-if (Time.time >= item.Deadline)
-{
-LostCount++;
-pendingStolen.RemoveAt(i);
-awaitingNextStealAfterLost = true;
-nextAllowedStealTime = Time.time + delayAfterLostBeforeNextRun;
-OnPresentBecameLost?.Invoke(item.Spot);
-}
-}
-}
+    private void Update()
+    {
+        if (HasWonGame || IsTransitioningToCredits)
+        {
+            return;
+        }
 
-private void TryTriggerGrinchSteal()
-{
-if (!hasTriggeredInitialEntrance || grinchMinion == null) return;
-if (grinchMinion.IsRunning) return;
-if (!awaitingNextStealAfterLost) return;
-if (Time.time < nextAllowedStealTime) return;
+        RefreshCounts();
+        UpdatePendingStolenDeadlines();
+        CheckWinCondition();
+    }
 
-PresentSpot targetSpot = FindSpotWithPresent(preferDifferentFromLast: true);
-if (targetSpot == null) return;
+    private void CollectSceneSpots()
+    {
+        PresentSpot[] found = FindObjectsByType<PresentSpot>(FindObjectsSortMode.None);
+        for (int i = 0; i < found.Length; i++)
+        {
+            PresentSpot spot = found[i];
+            if (spot != null && !allSpots.Contains(spot))
+            {
+                allSpots.Add(spot);
+            }
+        }
+    }
 
-if (!grinchMinion.gameObject.activeInHierarchy)
-{
-grinchMinion.gameObject.SetActive(true);
-return;
-}
+    private void CheckWinCondition()
+    {
+        if (HasWonGame || IsTransitioningToCredits)
+        {
+            return;
+        }
 
-awaitingNextStealAfterLost = false;
-lastTargetedSpot = targetSpot;
-nextAllowedStealTime = Time.time + delayAfterLostBeforeNextRun;
-grinchMinion.StartStealRun(targetSpot);
-}
+        if (targetPresentCount > 0 && PlacedCount >= targetPresentCount)
+        {
+            HasWonGame = true;
+            OnGameWon?.Invoke();
+            StartCoroutine(LoadCreditsRoutine());
+        }
+    }
 
-private PresentSpot FindSpotWithPresent(bool preferDifferentFromLast = false)
-{
-PresentSpot[] spots = FindObjectsByType<PresentSpot>(FindObjectsInactive.Exclude);
+    private IEnumerator LoadCreditsRoutine()
+    {
+        IsTransitioningToCredits = true;
 
-List<PresentSpot> preferredSpots = new List<PresentSpot>();
-List<PresentSpot> fallbackSpots = new List<PresentSpot>();
+        if (creditsLoadDelay > 0f)
+        {
+            yield return new WaitForSeconds(creditsLoadDelay);
+        }
 
-foreach (PresentSpot spot in spots)
-{
-if (spot == null || !spot.HasPresent || IsSpotAlreadyPending(spot))
-{
-continue;
-}
+        if (!string.IsNullOrWhiteSpace(creditsSceneName))
+        {
+            SceneManager.LoadScene(creditsSceneName);
+        }
+        else
+        {
+            Debug.LogWarning("PresentTracker: creditsSceneName is empty. Drag a scene into Credits Scene Asset or set the scene name.");
+        }
+    }
 
-fallbackSpots.Add(spot);
+    private void UpdatePendingStolenDeadlines()
+    {
+        if (pendingStolen.Count == 0)
+        {
+            return;
+        }
 
-if (!preferDifferentFromLast || spot != lastTargetedSpot)
-{
-preferredSpots.Add(spot);
-}
-}
+        float now = Time.time;
+        for (int i = pendingStolen.Count - 1; i >= 0; i--)
+        {
+            PendingStolenPresent entry = pendingStolen[i];
+            if (now >= entry.Deadline)
+            {
+                pendingStolen.RemoveAt(i);
+                LostCount++;
+                awaitingNextStealAfterLost = true;
+                nextAllowedStealTime = now + delayAfterLostBeforeNextRun;
+                OnPresentBecameLost?.Invoke(entry.Spot);
+            }
+        }
+    }
 
-if (preferredSpots.Count > 0)
-{
-int idx = UnityEngine.Random.Range(0, preferredSpots.Count);
-return preferredSpots[idx];
-}
+    public void RegisterSpot(PresentSpot spot)
+    {
+        if (spot != null && !allSpots.Contains(spot))
+        {
+            allSpots.Add(spot);
+            RefreshCounts();
+        }
+    }
 
-if (fallbackSpots.Count > 0)
-{
-int idx = UnityEngine.Random.Range(0, fallbackSpots.Count);
-return fallbackSpots[idx];
-}
+    public void NotifyPresentPlaced(PresentSpot spot)
+    {
+        if (spot != null && !allSpots.Contains(spot))
+        {
+            allSpots.Add(spot);
+        }
 
-return null;
-}
+        RefreshCounts();
 
-private bool IsSpotAlreadyPending(PresentSpot spot)
-{
-for (int i = 0; i < pendingStolen.Count; i++)
-{
-if (pendingStolen[i].Spot == spot)
-{
-return true;
-}
-}
-return false;
-}
+        if (HasWonGame || IsTransitioningToCredits)
+        {
+            return;
+        }
 
-public void RegisterPresentStolen(PresentSpot spot = null)
-{
-StolenCount++;
-pendingStolen.Add(new PendingStolenPresent
-{
-Spot = spot,
-Deadline = Time.time + recoverTimeLimit
-});
-RefreshSpotCounts();
-}
+        if (targetPresentCount > 0 && PlacedCount >= targetPresentCount)
+        {
+            CheckWinCondition();
+            return;
+        }
 
-public void RegisterPresentRecovered(PresentSpot spot = null)
-{
-RecoveredCount++;
+        if (grinchMinion == null)
+        {
+            return;
+        }
 
-if (spot != null)
-{
-for (int i = pendingStolen.Count - 1; i >= 0; i--)
-{
-if (pendingStolen[i].Spot == spot)
-{
-pendingStolen.RemoveAt(i);
-break;
-}
-}
-}
-else if (pendingStolen.Count > 0)
-{
-pendingStolen.RemoveAt(0);
-}
+        if (!hasTriggeredInitialEntrance && PlacedCount >= presentsNeededToEnter)
+        {
+            hasTriggeredInitialEntrance = true;
+            awaitingNextStealAfterLost = false;
+            grinchMinion.StartStealRun(spot);
+        }
+        else if (awaitingNextStealAfterLost && Time.time >= nextAllowedStealTime)
+        {
+            awaitingNextStealAfterLost = false;
+            grinchMinion.StartStealRun(spot);
+        }
+    }
 
-RefreshSpotCounts();
-}
+    public void NotifyPresentStolen(PresentSpot spot)
+    {
+        StolenCount++;
 
-private void CheckWinCondition()
-{
-if (TotalSpots >= targetPresentCount && PlacedCount >= targetPresentCount)
-{
-HasWonGame = true;
-Debug.Log("You win! All 30 present spots are filled.");
-OnGameWon?.Invoke();
-}
-}
+        for (int i = pendingStolen.Count - 1; i >= 0; i--)
+        {
+            if (pendingStolen[i].Spot == spot)
+            {
+                pendingStolen.RemoveAt(i);
+            }
+        }
 
-public void RefreshSpotCounts()
-{
-PresentSpot[] spots = FindObjectsByType<PresentSpot>(FindObjectsInactive.Exclude);
+        pendingStolen.Add(new PendingStolenPresent
+        {
+            Spot = spot,
+            Deadline = Time.time + recoverTimeLimit
+        });
 
-TotalSpots = spots.Length;
+        RefreshCounts();
+    }
 
-int placed = 0;
-foreach (PresentSpot spot in spots)
-{
-if (spot != null && spot.HasPresent)
-{
-placed++;
-}
-}
+    public void RegisterPresentStolen(PresentSpot spot)
+    {
+        NotifyPresentStolen(spot);
+    }
 
-PlacedCount = placed;
+    public void NotifyPresentRecovered(PresentSpot spot)
+    {
+        bool wasPending = false;
+        for (int i = pendingStolen.Count - 1; i >= 0; i--)
+        {
+            if (pendingStolen[i].Spot == spot)
+            {
+                pendingStolen.RemoveAt(i);
+                wasPending = true;
+            }
+        }
 
-if (!hasTriggeredInitialEntrance && PlacedCount >= presentsNeededToEnter)
-{
-hasTriggeredInitialEntrance = true;
-awaitingNextStealAfterLost = false;
-nextAllowedStealTime = Time.time + delayAfterLostBeforeNextRun;
+        if (wasPending)
+        {
+            RecoveredCount++;
+        }
 
-if (grinchMinion != null)
-{
-PresentSpot firstSpot = FindSpotWithPresent(preferDifferentFromLast: false);
-if (firstSpot != null)
-{
-lastTargetedSpot = firstSpot;
-grinchMinion.gameObject.SetActive(true);
-grinchMinion.StartStealRun(firstSpot);
-}
-else
-{
-grinchMinion.gameObject.SetActive(true);
-grinchMinion.StartEntranceOnly();
-}
-}
-}
-}
+        RefreshCounts();
+    }
+
+    public void RegisterPresentRecovered(PresentSpot spot)
+    {
+        NotifyPresentRecovered(spot);
+    }
+
+    public void RefreshCounts()
+    {
+        if (allSpots.Count == 0)
+        {
+            CollectSceneSpots();
+        }
+
+        allSpots.RemoveAll(s => s == null);
+        TotalSpots = allSpots.Count;
+
+        int placed = 0;
+        for (int i = 0; i < allSpots.Count; i++)
+        {
+            PresentSpot spot = allSpots[i];
+            if (spot != null && spot.HasPresent)
+            {
+                placed++;
+            }
+        }
+
+        PlacedCount = placed;
+    }
 }
